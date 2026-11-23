@@ -38,6 +38,197 @@
     }
   },
   {
+    "name": "New Year's Day",
+    "description": "New Year's Day is a state public holiday in 9 Indian states and union territories. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/new-year",
+    "locations": "AR, ML, MN, MZ, NL, PY, SK, TN, WB",
+    "states": [
+      {
+        "id": 356003,
+        "abbrev": "AR",
+        "name": "Arunachal Pradesh",
+        "exception": null,
+        "iso": "in-ar"
+      },
+      {
+        "id": 356021,
+        "abbrev": "ML",
+        "name": "Meghalaya",
+        "exception": null,
+        "iso": "in-ml"
+      },
+      {
+        "id": 356022,
+        "abbrev": "MN",
+        "name": "Manipur",
+        "exception": null,
+        "iso": "in-mn"
+      },
+      {
+        "id": 356024,
+        "abbrev": "MZ",
+        "name": "Mizoram",
+        "exception": null,
+        "iso": "in-mz"
+      },
+      {
+        "id": 356025,
+        "abbrev": "NL",
+        "name": "Nagaland",
+        "exception": null,
+        "iso": "in-nl"
+      },
+      {
+        "id": 356028,
+        "abbrev": "PY",
+        "name": "Puducherry",
+        "exception": null,
+        "iso": "in-py"
+      },
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      },
+      {
+        "id": 356031,
+        "abbrev": "TN",
+        "name": "Tamil Nadu",
+        "exception": null,
+        "iso": "in-tn"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-01-01",
+      "datetime": {
+        "year": 2028,
+        "month": 1,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Mannam Jayanthi",
+    "description": "Mannam Jayanthi is a state public holiday in Kerala. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/mannam-jayanthi",
+    "locations": "KL",
+    "states": [
+      {
+        "id": 356017,
+        "abbrev": "KL",
+        "name": "Kerala",
+        "exception": null,
+        "iso": "in-kl"
+      }
+    ],
+    "date": {
+      "iso": "2028-01-02",
+      "datetime": {
+        "year": 2028,
+        "month": 1,
+        "day": 2
+      }
+    }
+  },
+  {
+    "name": "Death Anniversary of Maharaja Gambhir Singh",
+    "description": "Death Anniversary of Maharaja Gambhir Singh is a state public holiday in Manipur. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/death-anniversary-of-maharaja-gambhir-singh",
+    "locations": "MN",
+    "states": [
+      {
+        "id": 356022,
+        "abbrev": "MN",
+        "name": "Manipur",
+        "exception": null,
+        "iso": "in-mn"
+      }
+    ],
+    "date": {
+      "iso": "2028-01-09",
+      "datetime": {
+        "year": 2028,
+        "month": 1,
+        "day": 9
+      }
+    }
+  },
+  {
+    "name": "Missionary Day",
+    "description": "Missionary Day is a state public holiday in Mizoram. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/missionary-day",
+    "locations": "MZ",
+    "states": [
+      {
+        "id": 356024,
+        "abbrev": "MZ",
+        "name": "Mizoram",
+        "exception": null,
+        "iso": "in-mz"
+      }
+    ],
+    "date": {
+      "iso": "2028-01-11",
+      "datetime": {
+        "year": 2028,
+        "month": 1,
+        "day": 11
+      }
+    }
+  },
+  {
+    "name": "Swami Vivekananda's Birthday",
+    "description": "Swami Vivekananda's Birthday is a state public holiday in West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/swami-vivekananda-s-birthday",
+    "locations": "WB",
+    "states": [
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-01-12",
+      "datetime": {
+        "year": 2028,
+        "month": 1,
+        "day": 12
+      }
+    }
+  },
+  {
     "name": "Pongal",
     "description": "Many southern states in India, particularly Tamil Nadu, celebrate Pongal as a thanksgiving for the good harvest season in mid-January every year.",
     "type": [
@@ -74,6 +265,101 @@
         "year": 2028,
         "month": 1,
         "day": 15
+      }
+    }
+  },
+  {
+    "name": "Netaji Subhas Chandra Bose Jayanti",
+    "description": "Netaji Subhas Chandra Bose Jayanti is a state public holiday in Assam, Odisha and West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/netaji-jayanti",
+    "locations": "AS, OD, WB",
+    "states": [
+      {
+        "id": 356004,
+        "abbrev": "AS",
+        "name": "Assam",
+        "exception": null,
+        "iso": "in-as"
+      },
+      {
+        "id": 356026,
+        "abbrev": "OD",
+        "name": "Odisha",
+        "exception": null,
+        "iso": "in-od"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-01-23",
+      "datetime": {
+        "year": 2028,
+        "month": 1,
+        "day": 23
+      }
+    }
+  },
+  {
+    "name": "Veer Surendra Sai Jayanti",
+    "description": "Veer Surendra Sai Jayanti is a state public holiday in Odisha. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/veer-surendra-sai-jayanti",
+    "locations": "OD",
+    "states": [
+      {
+        "id": 356026,
+        "abbrev": "OD",
+        "name": "Odisha",
+        "exception": null,
+        "iso": "in-od"
+      }
+    ],
+    "date": {
+      "iso": "2028-01-23",
+      "datetime": {
+        "year": 2028,
+        "month": 1,
+        "day": 23
+      }
+    }
+  },
+  {
+    "name": "Himachal Day",
+    "description": "Himachal Day is a state public holiday in Himachal Pradesh. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/himachal-day",
+    "locations": "HP",
+    "states": [
+      {
+        "id": 356012,
+        "abbrev": "HP",
+        "name": "Himachal Pradesh",
+        "exception": null,
+        "iso": "in-hp"
+      }
+    ],
+    "date": {
+      "iso": "2028-01-25",
+      "datetime": {
+        "year": 2028,
+        "month": 1,
+        "day": 25
       }
     }
   },
@@ -155,6 +441,197 @@
     }
   },
   {
+    "name": "Basant Panchami / Sir Chhotu Ram Jayanti",
+    "description": "Basant Panchami / Sir Chhotu Ram Jayanti is a state public holiday in Haryana. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/basant-panchami-sir-chhotu-ram-jayanti",
+    "locations": "HR",
+    "states": [
+      {
+        "id": 356013,
+        "abbrev": "HR",
+        "name": "Haryana",
+        "exception": null,
+        "iso": "in-hr"
+      }
+    ],
+    "date": {
+      "iso": "2028-01-31",
+      "datetime": {
+        "year": 2028,
+        "month": 1,
+        "day": 31
+      }
+    }
+  },
+  {
+    "name": "Me-Dam-Me-Phi",
+    "description": "Me-Dam-Me-Phi is a state public holiday in Assam. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/me-dam-me-phi",
+    "locations": "AS",
+    "states": [
+      {
+        "id": 356004,
+        "abbrev": "AS",
+        "name": "Assam",
+        "exception": null,
+        "iso": "in-as"
+      }
+    ],
+    "date": {
+      "iso": "2028-01-31",
+      "datetime": {
+        "year": 2028,
+        "month": 1,
+        "day": 31
+      }
+    }
+  },
+  {
+    "name": "Vasant Panchami / Saraswati Puja",
+    "description": "Vasant Panchami / Saraswati Puja is a state public holiday in Odisha and West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/vasant-panchami",
+    "locations": "OD, WB",
+    "states": [
+      {
+        "id": 356026,
+        "abbrev": "OD",
+        "name": "Odisha",
+        "exception": null,
+        "iso": "in-od"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-01-31",
+      "datetime": {
+        "year": 2028,
+        "month": 1,
+        "day": 31
+      }
+    }
+  },
+  {
+    "name": "Bir Chilarai Divas",
+    "description": "Bir Chilarai Divas is a state public holiday in Assam. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/bir-chilarai-divas",
+    "locations": "AS",
+    "states": [
+      {
+        "id": 356004,
+        "abbrev": "AS",
+        "name": "Assam",
+        "exception": null,
+        "iso": "in-as"
+      }
+    ],
+    "date": {
+      "iso": "2028-02-10",
+      "datetime": {
+        "year": 2028,
+        "month": 2,
+        "day": 10
+      }
+    }
+  },
+  {
+    "name": "Guru Ravidas Jayanti",
+    "description": "Guru Ravidas Jayanti is a state public holiday in 8 Indian states and union territories. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/guru-ravidas-jayanti",
+    "locations": "BR, HP, HR, JH, JK (Jammu Province), MP, PB, UP",
+    "states": [
+      {
+        "id": 356005,
+        "abbrev": "BR",
+        "name": "Bihar",
+        "exception": null,
+        "iso": "in-br"
+      },
+      {
+        "id": 356012,
+        "abbrev": "HP",
+        "name": "Himachal Pradesh",
+        "exception": null,
+        "iso": "in-hp"
+      },
+      {
+        "id": 356013,
+        "abbrev": "HR",
+        "name": "Haryana",
+        "exception": null,
+        "iso": "in-hr"
+      },
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      },
+      {
+        "id": 356015,
+        "abbrev": "JK",
+        "name": "Jammu and Kashmir",
+        "exception": "Jammu Province",
+        "iso": "in-jk"
+      },
+      {
+        "id": 356023,
+        "abbrev": "MP",
+        "name": "Madhya Pradesh",
+        "exception": null,
+        "iso": "in-mp"
+      },
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      },
+      {
+        "id": 356035,
+        "abbrev": "UP",
+        "name": "Uttar Pradesh",
+        "exception": null,
+        "iso": "in-up"
+      }
+    ],
+    "date": {
+      "iso": "2028-02-10",
+      "datetime": {
+        "year": 2028,
+        "month": 2,
+        "day": 10
+      }
+    }
+  },
+  {
     "name": "Valentine's Day",
     "description": "Valentine's Day is celebrated in many places worldwide, including in India, on February 14 each year.",
     "type": [
@@ -174,6 +651,60 @@
     }
   },
   {
+    "name": "Thakur Panchanan Barma's Birthday",
+    "description": "Thakur Panchanan Barma's Birthday is a state public holiday in West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/thakur-panchanan-barma-s-birthday",
+    "locations": "WB",
+    "states": [
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-02-14",
+      "datetime": {
+        "year": 2028,
+        "month": 2,
+        "day": 14
+      }
+    }
+  },
+  {
+    "name": "Lui-Ngai-Ni",
+    "description": "Lui-Ngai-Ni is a state public holiday in Manipur. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/lui-ngai-ni",
+    "locations": "MN",
+    "states": [
+      {
+        "id": 356022,
+        "abbrev": "MN",
+        "name": "Manipur",
+        "exception": null,
+        "iso": "in-mn"
+      }
+    ],
+    "date": {
+      "iso": "2028-02-15",
+      "datetime": {
+        "year": 2028,
+        "month": 2,
+        "day": 15
+      }
+    }
+  },
+  {
     "name": "Shivaji Jayanti",
     "description": "Shivaji Jayanti is a restricted holiday in India",
     "type": [
@@ -189,6 +720,87 @@
         "year": 2028,
         "month": 2,
         "day": 19
+      }
+    }
+  },
+  {
+    "name": "Chhatrapati Shivaji Maharaj Jayanti",
+    "description": "Chhatrapati Shivaji Maharaj Jayanti is a state public holiday in Maharashtra. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/shivaji-jayanti",
+    "locations": "MH",
+    "states": [
+      {
+        "id": 356020,
+        "abbrev": "MH",
+        "name": "Maharashtra",
+        "exception": null,
+        "iso": "in-mh"
+      }
+    ],
+    "date": {
+      "iso": "2028-02-19",
+      "datetime": {
+        "year": 2028,
+        "month": 2,
+        "day": 19
+      }
+    }
+  },
+  {
+    "name": "Arunachal Pradesh Statehood Day",
+    "description": "Arunachal Pradesh Statehood Day is a state public holiday in Arunachal Pradesh. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/arunachal-pradesh-statehood-day",
+    "locations": "AR",
+    "states": [
+      {
+        "id": 356003,
+        "abbrev": "AR",
+        "name": "Arunachal Pradesh",
+        "exception": null,
+        "iso": "in-ar"
+      }
+    ],
+    "date": {
+      "iso": "2028-02-20",
+      "datetime": {
+        "year": 2028,
+        "month": 2,
+        "day": 20
+      }
+    }
+  },
+  {
+    "name": "Mizoram State Day",
+    "description": "Mizoram State Day is a state public holiday in Mizoram. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/mizoram-state-day",
+    "locations": "MZ",
+    "states": [
+      {
+        "id": 356024,
+        "abbrev": "MZ",
+        "name": "Mizoram",
+        "exception": null,
+        "iso": "in-mz"
+      }
+    ],
+    "date": {
+      "iso": "2028-02-20",
+      "datetime": {
+        "year": 2028,
+        "month": 2,
+        "day": 20
       }
     }
   },
@@ -274,6 +886,67 @@
     }
   },
   {
+    "name": "Bihar Diwas",
+    "description": "Bihar Diwas is a state public holiday in Bihar. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/bihar-diwas",
+    "locations": "BR",
+    "states": [
+      {
+        "id": 356005,
+        "abbrev": "BR",
+        "name": "Bihar",
+        "exception": null,
+        "iso": "in-br"
+      }
+    ],
+    "date": {
+      "iso": "2028-03-22",
+      "datetime": {
+        "year": 2028,
+        "month": 3,
+        "day": 22
+      }
+    }
+  },
+  {
+    "name": "Shaheedi Diwas (Bhagat Singh, Rajguru and Sukhdev)",
+    "description": "Shaheedi Diwas (Bhagat Singh, Rajguru and Sukhdev) is a state public holiday in Haryana and Punjab. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/shaheedi-diwas",
+    "locations": "HR, PB",
+    "states": [
+      {
+        "id": 356013,
+        "abbrev": "HR",
+        "name": "Haryana",
+        "exception": null,
+        "iso": "in-hr"
+      },
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      }
+    ],
+    "date": {
+      "iso": "2028-03-23",
+      "datetime": {
+        "year": 2028,
+        "month": 3,
+        "day": 23
+      }
+    }
+  },
+  {
     "name": "Ugadi",
     "description": "Ugadi is a restricted holiday in India",
     "type": [
@@ -314,6 +987,33 @@
     }
   },
   {
+    "name": "Utkal Divas (Odisha Day)",
+    "description": "Utkal Divas (Odisha Day) is a state public holiday in Odisha. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/utkal-divas",
+    "locations": "OD",
+    "states": [
+      {
+        "id": 356026,
+        "abbrev": "OD",
+        "name": "Odisha",
+        "exception": null,
+        "iso": "in-od"
+      }
+    ],
+    "date": {
+      "iso": "2028-04-01",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 1
+      }
+    }
+  },
+  {
     "name": "Rama Navami",
     "description": "Rama Navami is a Hindu festival that celebrates the birth of Rama, the first son of King Dasaratha of Ayodhya.",
     "type": [
@@ -330,6 +1030,86 @@
         "year": 2028,
         "month": 4,
         "day": 3
+      }
+    }
+  },
+  {
+    "name": "Babu Jagjivan Ram's Birthday",
+    "description": "Babu Jagjivan Ram's Birthday is a state public holiday in Andhra Pradesh and Telangana. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/jagjivan-ram-jayanti",
+    "locations": "AP, TS",
+    "states": [
+      {
+        "id": 356002,
+        "abbrev": "AP",
+        "name": "Andhra Pradesh",
+        "exception": null,
+        "iso": "in-ap"
+      },
+      {
+        "id": 356033,
+        "abbrev": "TS",
+        "name": "Telangana",
+        "exception": null,
+        "iso": "in-ts"
+      }
+    ],
+    "date": {
+      "iso": "2028-04-05",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 5
+      }
+    }
+  },
+  {
+    "name": "Mahavir Jayanti (provisional forecast)",
+    "description": "Provisional forecast of a recurring central-government gazetted holiday, calculated using holidays 0.104. The DoPT annual holiday order and any local moon-sighting confirmation for this year have not been verified. State and private-sector entitlements vary.",
+    "type": [
+      "National holiday"
+    ],
+    "primary_type": "Gazetted Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/mahavir-jayanti",
+    "locations": "Central government offices; regional and private-sector calendars vary",
+    "states": "All",
+    "date": {
+      "iso": "2028-04-07",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 7
+      }
+    }
+  },
+  {
+    "name": "Guru Nabha Dass Jayanti",
+    "description": "Guru Nabha Dass Jayanti is a state public holiday in Punjab. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/guru-nabha-dass-jayanti",
+    "locations": "PB",
+    "states": [
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      }
+    ],
+    "date": {
+      "iso": "2028-04-08",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 8
       }
     }
   },
@@ -353,6 +1133,33 @@
     }
   },
   {
+    "name": "Mahatma Jyotiba Phule Jayanti",
+    "description": "Mahatma Jyotiba Phule Jayanti is a state public holiday in Rajasthan. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/mahatma-jyotiba-phule-jayanti",
+    "locations": "RJ",
+    "states": [
+      {
+        "id": 356029,
+        "abbrev": "RJ",
+        "name": "Rajasthan",
+        "exception": null,
+        "iso": "in-rj"
+      }
+    ],
+    "date": {
+      "iso": "2028-04-11",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 11
+      }
+    }
+  },
+  {
     "name": "Maundy Thursday",
     "description": "Maundy Thursday is a Christian observance on the Thursday during Holy Week. It is the day before Good Friday.",
     "type": [
@@ -363,6 +1170,33 @@
     "canonical_url": "https://calendarific.com/holiday/india/maundy-thursday",
     "locations": "All",
     "states": "All",
+    "date": {
+      "iso": "2028-04-13",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 13
+      }
+    }
+  },
+  {
+    "name": "Maundy Thursday",
+    "description": "Maundy Thursday is a state public holiday in Kerala. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/maundy-thursday",
+    "locations": "KL",
+    "states": [
+      {
+        "id": 356017,
+        "abbrev": "KL",
+        "name": "Kerala",
+        "exception": null,
+        "iso": "in-kl"
+      }
+    ],
     "date": {
       "iso": "2028-04-13",
       "datetime": {
@@ -411,6 +1245,214 @@
     }
   },
   {
+    "name": "Ambedkar Jayanti",
+    "description": "Ambedkar Jayanti is a state public holiday in 23 Indian states and union territories. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/ambedkar-jayanti",
+    "locations": "AP, BR, CG, DH, DL, GA, GJ, HP, JH, JK, KA, KL, LA, MH, OD, PB, PY (Yanam region), RJ, SK, TS, UK, UP, WB",
+    "states": [
+      {
+        "id": 356002,
+        "abbrev": "AP",
+        "name": "Andhra Pradesh",
+        "exception": null,
+        "iso": "in-ap"
+      },
+      {
+        "id": 356005,
+        "abbrev": "BR",
+        "name": "Bihar",
+        "exception": null,
+        "iso": "in-br"
+      },
+      {
+        "id": 356006,
+        "abbrev": "CG",
+        "name": "Chhattisgarh",
+        "exception": null,
+        "iso": "in-cg"
+      },
+      {
+        "id": 356008,
+        "abbrev": "DH",
+        "name": "Dadra and Nagar Haveli and Daman and Diu",
+        "exception": null,
+        "iso": "in-dh"
+      },
+      {
+        "id": 356009,
+        "abbrev": "DL",
+        "name": "Delhi",
+        "exception": null,
+        "iso": "in-dl"
+      },
+      {
+        "id": 356010,
+        "abbrev": "GA",
+        "name": "Goa",
+        "exception": null,
+        "iso": "in-ga"
+      },
+      {
+        "id": 356011,
+        "abbrev": "GJ",
+        "name": "Gujarat",
+        "exception": null,
+        "iso": "in-gj"
+      },
+      {
+        "id": 356012,
+        "abbrev": "HP",
+        "name": "Himachal Pradesh",
+        "exception": null,
+        "iso": "in-hp"
+      },
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      },
+      {
+        "id": 356015,
+        "abbrev": "JK",
+        "name": "Jammu and Kashmir",
+        "exception": null,
+        "iso": "in-jk"
+      },
+      {
+        "id": 356016,
+        "abbrev": "KA",
+        "name": "Karnataka",
+        "exception": null,
+        "iso": "in-ka"
+      },
+      {
+        "id": 356017,
+        "abbrev": "KL",
+        "name": "Kerala",
+        "exception": null,
+        "iso": "in-kl"
+      },
+      {
+        "id": 356018,
+        "abbrev": "LA",
+        "name": "Ladakh",
+        "exception": null,
+        "iso": "in-la"
+      },
+      {
+        "id": 356020,
+        "abbrev": "MH",
+        "name": "Maharashtra",
+        "exception": null,
+        "iso": "in-mh"
+      },
+      {
+        "id": 356026,
+        "abbrev": "OD",
+        "name": "Odisha",
+        "exception": null,
+        "iso": "in-od"
+      },
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      },
+      {
+        "id": 356028,
+        "abbrev": "PY",
+        "name": "Puducherry",
+        "exception": "Yanam region",
+        "iso": "in-py"
+      },
+      {
+        "id": 356029,
+        "abbrev": "RJ",
+        "name": "Rajasthan",
+        "exception": null,
+        "iso": "in-rj"
+      },
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      },
+      {
+        "id": 356033,
+        "abbrev": "TS",
+        "name": "Telangana",
+        "exception": null,
+        "iso": "in-ts"
+      },
+      {
+        "id": 356034,
+        "abbrev": "UK",
+        "name": "Uttarakhand",
+        "exception": null,
+        "iso": "in-uk"
+      },
+      {
+        "id": 356035,
+        "abbrev": "UP",
+        "name": "Uttar Pradesh",
+        "exception": null,
+        "iso": "in-up"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-04-14",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 14
+      }
+    }
+  },
+  {
+    "name": "Himachal Day",
+    "description": "Himachal Day is a state public holiday in Himachal Pradesh. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/himachal-day",
+    "locations": "HP",
+    "states": [
+      {
+        "id": 356012,
+        "abbrev": "HP",
+        "name": "Himachal Pradesh",
+        "exception": null,
+        "iso": "in-hp"
+      }
+    ],
+    "date": {
+      "iso": "2028-04-15",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 15
+      }
+    }
+  },
+  {
     "name": "Easter Day",
     "description": "Easter Sunday commemorates Jesus Christ's resurrection, according to Christian belief.",
     "type": [
@@ -430,6 +1472,114 @@
     }
   },
   {
+    "name": "Easter",
+    "description": "Easter is a state public holiday in Kerala. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/easter",
+    "locations": "KL",
+    "states": [
+      {
+        "id": 356017,
+        "abbrev": "KL",
+        "name": "Kerala",
+        "exception": null,
+        "iso": "in-kl"
+      }
+    ],
+    "date": {
+      "iso": "2028-04-16",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 16
+      }
+    }
+  },
+  {
+    "name": "Sati Sadhani Divas",
+    "description": "Sati Sadhani Divas is a state public holiday in Assam. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/sati-sadhani-divas",
+    "locations": "AS",
+    "states": [
+      {
+        "id": 356004,
+        "abbrev": "AS",
+        "name": "Assam",
+        "exception": null,
+        "iso": "in-as"
+      }
+    ],
+    "date": {
+      "iso": "2028-04-21",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 21
+      }
+    }
+  },
+  {
+    "name": "Khongjom Day",
+    "description": "Khongjom Day is a state public holiday in Manipur. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/khongjom-day",
+    "locations": "MN",
+    "states": [
+      {
+        "id": 356022,
+        "abbrev": "MN",
+        "name": "Manipur",
+        "exception": null,
+        "iso": "in-mn"
+      }
+    ],
+    "date": {
+      "iso": "2028-04-23",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 23
+      }
+    }
+  },
+  {
+    "name": "Veer Kunwar Singh Jayanti",
+    "description": "Veer Kunwar Singh Jayanti is a state public holiday in Bihar. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/veer-kunwar-singh-jayanti",
+    "locations": "BR",
+    "states": [
+      {
+        "id": 356005,
+        "abbrev": "BR",
+        "name": "Bihar",
+        "exception": null,
+        "iso": "in-br"
+      }
+    ],
+    "date": {
+      "iso": "2028-04-23",
+      "datetime": {
+        "year": 2028,
+        "month": 4,
+        "day": 23
+      }
+    }
+  },
+  {
     "name": "International Worker's Day",
     "description": "",
     "type": [
@@ -439,6 +1589,130 @@
     "canonical_url": "https://calendarific.com/holiday/india/may-day",
     "locations": "All",
     "states": "All",
+    "date": {
+      "iso": "2028-05-01",
+      "datetime": {
+        "year": 2028,
+        "month": 5,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Maharashtra Day",
+    "description": "Maharashtra Day is a state public holiday in Maharashtra. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/maharashtra-day",
+    "locations": "MH",
+    "states": [
+      {
+        "id": 356020,
+        "abbrev": "MH",
+        "name": "Maharashtra",
+        "exception": null,
+        "iso": "in-mh"
+      }
+    ],
+    "date": {
+      "iso": "2028-05-01",
+      "datetime": {
+        "year": 2028,
+        "month": 5,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "May Day",
+    "description": "May Day is a state public holiday in 11 Indian states and union territories. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/may-day",
+    "locations": "AS, BR, GA, JH, KA, KL, MN, PB, PY, TN, WB",
+    "states": [
+      {
+        "id": 356004,
+        "abbrev": "AS",
+        "name": "Assam",
+        "exception": null,
+        "iso": "in-as"
+      },
+      {
+        "id": 356005,
+        "abbrev": "BR",
+        "name": "Bihar",
+        "exception": null,
+        "iso": "in-br"
+      },
+      {
+        "id": 356010,
+        "abbrev": "GA",
+        "name": "Goa",
+        "exception": null,
+        "iso": "in-ga"
+      },
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      },
+      {
+        "id": 356016,
+        "abbrev": "KA",
+        "name": "Karnataka",
+        "exception": null,
+        "iso": "in-ka"
+      },
+      {
+        "id": 356017,
+        "abbrev": "KL",
+        "name": "Kerala",
+        "exception": null,
+        "iso": "in-kl"
+      },
+      {
+        "id": 356022,
+        "abbrev": "MN",
+        "name": "Manipur",
+        "exception": null,
+        "iso": "in-mn"
+      },
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      },
+      {
+        "id": 356028,
+        "abbrev": "PY",
+        "name": "Puducherry",
+        "exception": null,
+        "iso": "in-py"
+      },
+      {
+        "id": 356031,
+        "abbrev": "TN",
+        "name": "Tamil Nadu",
+        "exception": null,
+        "iso": "in-tn"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
     "date": {
       "iso": "2028-05-01",
       "datetime": {
@@ -468,6 +1742,113 @@
     }
   },
   {
+    "name": "Buddha Purnima (provisional forecast)",
+    "description": "Provisional forecast of a recurring central-government gazetted holiday, calculated using holidays 0.104. The DoPT annual holiday order and any local moon-sighting confirmation for this year have not been verified. State and private-sector entitlements vary.",
+    "type": [
+      "National holiday"
+    ],
+    "primary_type": "Gazetted Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/buddha-purnima",
+    "locations": "Central government offices; regional and private-sector calendars vary",
+    "states": "All",
+    "date": {
+      "iso": "2028-05-08",
+      "datetime": {
+        "year": 2028,
+        "month": 5,
+        "day": 8
+      }
+    }
+  },
+  {
+    "name": "Pandit Raghunath Murmu's Birthday",
+    "description": "Pandit Raghunath Murmu's Birthday is a state public holiday in Odisha and West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/pandit-raghunath-murmu-s-birthday",
+    "locations": "OD, WB",
+    "states": [
+      {
+        "id": 356026,
+        "abbrev": "OD",
+        "name": "Odisha",
+        "exception": null,
+        "iso": "in-od"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-05-08",
+      "datetime": {
+        "year": 2028,
+        "month": 5,
+        "day": 8
+      }
+    }
+  },
+  {
+    "name": "Shyadar Pidar",
+    "description": "Shyadar Pidar is a state public holiday in Sikkim. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/shyadar-pidar",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2028-05-08",
+      "datetime": {
+        "year": 2028,
+        "month": 5,
+        "day": 8
+      }
+    }
+  },
+  {
+    "name": "Rabindranath Tagore Jayanti",
+    "description": "Rabindranath Tagore Jayanti is a state public holiday in West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/tagore-jayanti",
+    "locations": "WB",
+    "states": [
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-05-09",
+      "datetime": {
+        "year": 2028,
+        "month": 5,
+        "day": 9
+      }
+    }
+  },
+  {
     "name": "Mother's Day",
     "description": "Mother's Day celebrates the achievements and efforts of mothers and mother figures.",
     "type": [
@@ -487,6 +1868,60 @@
     }
   },
   {
+    "name": "Sikkim State Day",
+    "description": "Sikkim State Day is a state public holiday in Sikkim. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/sikkim-state-day",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2028-05-16",
+      "datetime": {
+        "year": 2028,
+        "month": 5,
+        "day": 16
+      }
+    }
+  },
+  {
+    "name": "Kazi Nazrul Islam Jayanti",
+    "description": "Kazi Nazrul Islam Jayanti is a state public holiday in Tripura. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/kazi-nazrul-islam-jayanti",
+    "locations": "TR",
+    "states": [
+      {
+        "id": 356032,
+        "abbrev": "TR",
+        "name": "Tripura",
+        "exception": null,
+        "iso": "in-tr"
+      }
+    ],
+    "date": {
+      "iso": "2028-05-26",
+      "datetime": {
+        "year": 2028,
+        "month": 5,
+        "day": 26
+      }
+    }
+  },
+  {
     "name": "Muharram/Ashura (Provisional)",
     "description": "Muharram, or the Islamic New Year, is a public holiday in India. Provisional date: official confirmation has not been recorded for this occurrence. The date or holiday arrangements may change.",
     "type": [
@@ -502,6 +1937,33 @@
         "year": 2028,
         "month": 6,
         "day": 4
+      }
+    }
+  },
+  {
+    "name": "YMA Day",
+    "description": "YMA Day is a state public holiday in Mizoram. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/yma-day",
+    "locations": "MZ",
+    "states": [
+      {
+        "id": 356024,
+        "abbrev": "MZ",
+        "name": "Mizoram",
+        "exception": null,
+        "iso": "in-mz"
+      }
+    ],
+    "date": {
+      "iso": "2028-06-15",
+      "datetime": {
+        "year": 2028,
+        "month": 6,
+        "day": 15
       }
     }
   },
@@ -547,6 +2009,33 @@
     }
   },
   {
+    "name": "Rev. Thomas Jones Day",
+    "description": "Rev. Thomas Jones Day is a state public holiday in Meghalaya (Khasi Hills, Jaintia Hills and Ri-Bhoi districts). This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/rev-thomas-jones-day",
+    "locations": "ML (Khasi Hills, Jaintia Hills and Ri-Bhoi districts)",
+    "states": [
+      {
+        "id": 356021,
+        "abbrev": "ML",
+        "name": "Meghalaya",
+        "exception": "Khasi Hills, Jaintia Hills and Ri-Bhoi districts",
+        "iso": "in-ml"
+      }
+    ],
+    "date": {
+      "iso": "2028-06-22",
+      "datetime": {
+        "year": 2028,
+        "month": 6,
+        "day": 22
+      }
+    }
+  },
+  {
     "name": "Rath Yatra",
     "description": "Rath Yatra is a restricted holiday in India",
     "type": [
@@ -567,6 +2056,221 @@
     }
   },
   {
+    "name": "Hul Diwas",
+    "description": "Hul Diwas is a state public holiday in Jharkhand. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/hul-diwas",
+    "locations": "JH",
+    "states": [
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      }
+    ],
+    "date": {
+      "iso": "2028-06-30",
+      "datetime": {
+        "year": 2028,
+        "month": 6,
+        "day": 30
+      }
+    }
+  },
+  {
+    "name": "Remna Ni",
+    "description": "Remna Ni is a state public holiday in Mizoram. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/remna-ni",
+    "locations": "MZ",
+    "states": [
+      {
+        "id": 356024,
+        "abbrev": "MZ",
+        "name": "Mizoram",
+        "exception": null,
+        "iso": "in-mz"
+      }
+    ],
+    "date": {
+      "iso": "2028-06-30",
+      "datetime": {
+        "year": 2028,
+        "month": 6,
+        "day": 30
+      }
+    }
+  },
+  {
+    "name": "Guru Hargobind Jayanti",
+    "description": "Guru Hargobind Jayanti is a state public holiday in Jammu and Kashmir. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/guru-hargobind-jayanti",
+    "locations": "JK",
+    "states": [
+      {
+        "id": 356015,
+        "abbrev": "JK",
+        "name": "Jammu and Kashmir",
+        "exception": null,
+        "iso": "in-jk"
+      }
+    ],
+    "date": {
+      "iso": "2028-07-05",
+      "datetime": {
+        "year": 2028,
+        "month": 7,
+        "day": 5
+      }
+    }
+  },
+  {
+    "name": "MHIP Day",
+    "description": "MHIP Day is a state public holiday in Mizoram. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/mhip-day",
+    "locations": "MZ",
+    "states": [
+      {
+        "id": 356024,
+        "abbrev": "MZ",
+        "name": "Mizoram",
+        "exception": null,
+        "iso": "in-mz"
+      }
+    ],
+    "date": {
+      "iso": "2028-07-06",
+      "datetime": {
+        "year": 2028,
+        "month": 7,
+        "day": 6
+      }
+    }
+  },
+  {
+    "name": "Bhanu Jayanti",
+    "description": "Bhanu Jayanti is a state public holiday in Sikkim and West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/bhanu-jayanti",
+    "locations": "SK, WB (Darjeeling and Kalimpong districts)",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": "Darjeeling and Kalimpong districts",
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-07-13",
+      "datetime": {
+        "year": 2028,
+        "month": 7,
+        "day": 13
+      }
+    }
+  },
+  {
+    "name": "Death Anniversary of U Tirot Sing",
+    "description": "Death Anniversary of U Tirot Sing is a state public holiday in Meghalaya. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/death-anniversary-of-u-tirot-sing",
+    "locations": "ML",
+    "states": [
+      {
+        "id": 356021,
+        "abbrev": "ML",
+        "name": "Meghalaya",
+        "exception": null,
+        "iso": "in-ml"
+      }
+    ],
+    "date": {
+      "iso": "2028-07-17",
+      "datetime": {
+        "year": 2028,
+        "month": 7,
+        "day": 17
+      }
+    }
+  },
+  {
+    "name": "Shaheed Udham Singh Martyrdom Day",
+    "description": "Shaheed Udham Singh Martyrdom Day is a state public holiday in Haryana. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/shaheed-udham-singh-martyrdom-day",
+    "locations": "HR",
+    "states": [
+      {
+        "id": 356013,
+        "abbrev": "HR",
+        "name": "Haryana",
+        "exception": null,
+        "iso": "in-hr"
+      }
+    ],
+    "date": {
+      "iso": "2028-07-31",
+      "datetime": {
+        "year": 2028,
+        "month": 7,
+        "day": 31
+      }
+    }
+  },
+  {
+    "name": "Milad un-Nabi (provisional forecast)",
+    "description": "Provisional forecast of a recurring central-government gazetted holiday, calculated using holidays 0.104. The DoPT annual holiday order and any local moon-sighting confirmation for this year have not been verified. State and private-sector entitlements vary.",
+    "type": [
+      "National holiday"
+    ],
+    "primary_type": "Gazetted Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/milad-un-nabi",
+    "locations": "Central government offices; regional and private-sector calendars vary",
+    "states": "All",
+    "date": {
+      "iso": "2028-08-04",
+      "datetime": {
+        "year": 2028,
+        "month": 8,
+        "day": 4
+      }
+    }
+  },
+  {
     "name": "Raksha Bandhan (Rakhi)",
     "description": "Raksha Bandhan is a Hindu festival that is celebrated on the full moon of the Hindu month of Shravana (Shravan Poornima). The day is also sometimes referred to as Brother and Sister Day because it honors the relationship between brother and sister.",
     "type": [
@@ -577,6 +2281,96 @@
     "canonical_url": "https://calendarific.com/holiday/india/raksha-bandhan",
     "locations": "All",
     "states": "All",
+    "date": {
+      "iso": "2028-08-05",
+      "datetime": {
+        "year": 2028,
+        "month": 8,
+        "day": 5
+      }
+    }
+  },
+  {
+    "name": "Raksha Bandhan",
+    "description": "Raksha Bandhan is a state public holiday in 10 Indian states and union territories. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/raksha-bandhan",
+    "locations": "CG, DH, GJ, HP (women employees only), HR, MP, RJ, UK, UP, WB",
+    "states": [
+      {
+        "id": 356006,
+        "abbrev": "CG",
+        "name": "Chhattisgarh",
+        "exception": null,
+        "iso": "in-cg"
+      },
+      {
+        "id": 356008,
+        "abbrev": "DH",
+        "name": "Dadra and Nagar Haveli and Daman and Diu",
+        "exception": null,
+        "iso": "in-dh"
+      },
+      {
+        "id": 356011,
+        "abbrev": "GJ",
+        "name": "Gujarat",
+        "exception": null,
+        "iso": "in-gj"
+      },
+      {
+        "id": 356012,
+        "abbrev": "HP",
+        "name": "Himachal Pradesh",
+        "exception": "women employees only",
+        "iso": "in-hp"
+      },
+      {
+        "id": 356013,
+        "abbrev": "HR",
+        "name": "Haryana",
+        "exception": null,
+        "iso": "in-hr"
+      },
+      {
+        "id": 356023,
+        "abbrev": "MP",
+        "name": "Madhya Pradesh",
+        "exception": null,
+        "iso": "in-mp"
+      },
+      {
+        "id": 356029,
+        "abbrev": "RJ",
+        "name": "Rajasthan",
+        "exception": null,
+        "iso": "in-rj"
+      },
+      {
+        "id": 356034,
+        "abbrev": "UK",
+        "name": "Uttarakhand",
+        "exception": null,
+        "iso": "in-uk"
+      },
+      {
+        "id": 356035,
+        "abbrev": "UP",
+        "name": "Uttar Pradesh",
+        "exception": null,
+        "iso": "in-up"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
     "date": {
       "iso": "2028-08-05",
       "datetime": {
@@ -602,6 +2396,67 @@
         "year": 2028,
         "month": 8,
         "day": 6
+      }
+    }
+  },
+  {
+    "name": "Tendong Lho Rum Faat",
+    "description": "Tendong Lho Rum Faat is a state public holiday in Sikkim. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/tendong-lho-rum-faat",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2028-08-08",
+      "datetime": {
+        "year": 2028,
+        "month": 8,
+        "day": 8
+      }
+    }
+  },
+  {
+    "name": "World Indigenous Peoples Day",
+    "description": "World Indigenous Peoples Day is a state public holiday in Chhattisgarh and Rajasthan. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/indigenous-peoples-day",
+    "locations": "CG, RJ",
+    "states": [
+      {
+        "id": 356006,
+        "abbrev": "CG",
+        "name": "Chhattisgarh",
+        "exception": null,
+        "iso": "in-cg"
+      },
+      {
+        "id": 356029,
+        "abbrev": "RJ",
+        "name": "Rajasthan",
+        "exception": null,
+        "iso": "in-rj"
+      }
+    ],
+    "date": {
+      "iso": "2028-08-09",
+      "datetime": {
+        "year": 2028,
+        "month": 8,
+        "day": 9
       }
     }
   },
@@ -646,6 +2501,74 @@
     }
   },
   {
+    "name": "Patriots' Day",
+    "description": "Patriots' Day is a state public holiday in Manipur. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/patriots-day",
+    "locations": "MN",
+    "states": [
+      {
+        "id": 356022,
+        "abbrev": "MN",
+        "name": "Manipur",
+        "exception": null,
+        "iso": "in-mn"
+      }
+    ],
+    "date": {
+      "iso": "2028-08-13",
+      "datetime": {
+        "year": 2028,
+        "month": 8,
+        "day": 13
+      }
+    }
+  },
+  {
+    "name": "Parsi New Year",
+    "description": "Parsi New Year is a state public holiday in Dadra and Nagar Haveli and Daman and Diu, Gujarat and Maharashtra. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/parsi-new-year",
+    "locations": "DH, GJ, MH",
+    "states": [
+      {
+        "id": 356008,
+        "abbrev": "DH",
+        "name": "Dadra and Nagar Haveli and Daman and Diu",
+        "exception": null,
+        "iso": "in-dh"
+      },
+      {
+        "id": 356011,
+        "abbrev": "GJ",
+        "name": "Gujarat",
+        "exception": null,
+        "iso": "in-gj"
+      },
+      {
+        "id": 356020,
+        "abbrev": "MH",
+        "name": "Maharashtra",
+        "exception": null,
+        "iso": "in-mh"
+      }
+    ],
+    "date": {
+      "iso": "2028-08-14",
+      "datetime": {
+        "year": 2028,
+        "month": 8,
+        "day": 14
+      }
+    }
+  },
+  {
     "name": "Independence Day",
     "description": "India's Independence Day is an annual gazetted holiday on August 15 to commemorate the day India became an independent nation.",
     "type": [
@@ -661,6 +2584,60 @@
         "year": 2028,
         "month": 8,
         "day": 15
+      }
+    }
+  },
+  {
+    "name": "Birthday of Maharaja Bir Bikram Kishore Manikya",
+    "description": "Birthday of Maharaja Bir Bikram Kishore Manikya is a state public holiday in Tripura. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/birthday-of-maharaja-bir-bikram-kishore-manikya",
+    "locations": "TR",
+    "states": [
+      {
+        "id": 356032,
+        "abbrev": "TR",
+        "name": "Tripura",
+        "exception": null,
+        "iso": "in-tr"
+      }
+    ],
+    "date": {
+      "iso": "2028-08-19",
+      "datetime": {
+        "year": 2028,
+        "month": 8,
+        "day": 19
+      }
+    }
+  },
+  {
+    "name": "Nepali Bhasha Manyata Diwas",
+    "description": "Nepali Bhasha Manyata Diwas is a state public holiday in Sikkim. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/nepali-bhasha-manyata-diwas",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2028-08-20",
+      "datetime": {
+        "year": 2028,
+        "month": 8,
+        "day": 20
       }
     }
   },
@@ -685,6 +2662,74 @@
     }
   },
   {
+    "name": "Karma Puja",
+    "description": "Karma Puja is a state public holiday in Assam, Jharkhand and West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/karma-puja",
+    "locations": "AS, JH, WB",
+    "states": [
+      {
+        "id": 356004,
+        "abbrev": "AS",
+        "name": "Assam",
+        "exception": null,
+        "iso": "in-as"
+      },
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-08-30",
+      "datetime": {
+        "year": 2028,
+        "month": 8,
+        "day": 30
+      }
+    }
+  },
+  {
+    "name": "Karma Puja",
+    "description": "Karma Puja is a state public holiday in Jharkhand. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/karma-puja",
+    "locations": "JH",
+    "states": [
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      }
+    ],
+    "date": {
+      "iso": "2028-08-31",
+      "datetime": {
+        "year": 2028,
+        "month": 8,
+        "day": 31
+      }
+    }
+  },
+  {
     "name": "Onam",
     "description": "Onam is a restricted holiday in India",
     "type": [
@@ -705,6 +2750,60 @@
     }
   },
   {
+    "name": "Indra Jatra",
+    "description": "Indra Jatra is a state public holiday in Sikkim. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/indra-jatra",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2028-09-02",
+      "datetime": {
+        "year": 2028,
+        "month": 9,
+        "day": 2
+      }
+    }
+  },
+  {
+    "name": "Kail Muhurtha",
+    "description": "Kail Muhurtha is a state public holiday in Karnataka (Kodagu district). This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/kail-muhurtha",
+    "locations": "KA (Kodagu district)",
+    "states": [
+      {
+        "id": 356016,
+        "abbrev": "KA",
+        "name": "Karnataka",
+        "exception": "Kodagu district",
+        "iso": "in-ka"
+      }
+    ],
+    "date": {
+      "iso": "2028-09-03",
+      "datetime": {
+        "year": 2028,
+        "month": 9,
+        "day": 3
+      }
+    }
+  },
+  {
     "name": "First Day of Sharad Navratri",
     "description": "First Day of Sharad Navratri is a observance and Hindu holiday in India",
     "type": [
@@ -715,6 +2814,94 @@
     "canonical_url": "https://calendarific.com/holiday/india/navratri",
     "locations": "All",
     "states": "All",
+    "date": {
+      "iso": "2028-09-19",
+      "datetime": {
+        "year": 2028,
+        "month": 9,
+        "day": 19
+      }
+    }
+  },
+  {
+    "name": "Maharaja Agrasen Jayanti",
+    "description": "Maharaja Agrasen Jayanti is a state public holiday in Haryana and Punjab. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/agrasen-jayanti",
+    "locations": "HR, PB",
+    "states": [
+      {
+        "id": 356013,
+        "abbrev": "HR",
+        "name": "Haryana",
+        "exception": null,
+        "iso": "in-hr"
+      },
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      }
+    ],
+    "date": {
+      "iso": "2028-09-19",
+      "datetime": {
+        "year": 2028,
+        "month": 9,
+        "day": 19
+      }
+    }
+  },
+  {
+    "name": "Navratra Sthapana / Maharaja Agrasen Jayanti",
+    "description": "Navratra Sthapana / Maharaja Agrasen Jayanti is a state public holiday in Rajasthan. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/navratra-sthapana-agrasen-jayanti",
+    "locations": "RJ",
+    "states": [
+      {
+        "id": 356029,
+        "abbrev": "RJ",
+        "name": "Rajasthan",
+        "exception": null,
+        "iso": "in-rj"
+      }
+    ],
+    "date": {
+      "iso": "2028-09-19",
+      "datetime": {
+        "year": 2028,
+        "month": 9,
+        "day": 19
+      }
+    }
+  },
+  {
+    "name": "Navratri (First Day)",
+    "description": "Navratri (First Day) is a state public holiday in Jharkhand. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/navratri",
+    "locations": "JH",
+    "states": [
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      }
+    ],
     "date": {
       "iso": "2028-09-19",
       "datetime": {
@@ -747,6 +2934,60 @@
     }
   },
   {
+    "name": "Haryana Veer and Shaheedi Diwas (Haryana War Heroes' Martyrdom Day)",
+    "description": "Haryana Veer and Shaheedi Diwas (Haryana War Heroes' Martyrdom Day) is a state public holiday in Haryana. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/haryana-veer-and-shaheedi-diwas-haryana-war-heroes-martyrdom-day",
+    "locations": "HR",
+    "states": [
+      {
+        "id": 356013,
+        "abbrev": "HR",
+        "name": "Haryana",
+        "exception": null,
+        "iso": "in-hr"
+      }
+    ],
+    "date": {
+      "iso": "2028-09-23",
+      "datetime": {
+        "year": 2028,
+        "month": 9,
+        "day": 23
+      }
+    }
+  },
+  {
+    "name": "Maharaja Hari Singh Jayanti",
+    "description": "Maharaja Hari Singh Jayanti is a state public holiday in Jammu and Kashmir. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/maharaja-hari-singh-jayanti",
+    "locations": "JK",
+    "states": [
+      {
+        "id": 356015,
+        "abbrev": "JK",
+        "name": "Jammu and Kashmir",
+        "exception": null,
+        "iso": "in-jk"
+      }
+    ],
+    "date": {
+      "iso": "2028-09-23",
+      "datetime": {
+        "year": 2028,
+        "month": 9,
+        "day": 23
+      }
+    }
+  },
+  {
     "name": "First Day of Durga Puja Festivities",
     "description": "First Day of Durga Puja Festivities is a observance and Hindu holiday in India",
     "type": [
@@ -763,6 +3004,33 @@
         "year": 2028,
         "month": 9,
         "day": 24
+      }
+    }
+  },
+  {
+    "name": "Saraswati Puja / Ayudha Puja",
+    "description": "Saraswati Puja / Ayudha Puja is a state public holiday in Puducherry (Puducherry and Karaikal regions). This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/ayudha-puja",
+    "locations": "PY (Puducherry and Karaikal regions)",
+    "states": [
+      {
+        "id": 356028,
+        "abbrev": "PY",
+        "name": "Puducherry",
+        "exception": "Puducherry and Karaikal regions",
+        "iso": "in-py"
+      }
+    ],
+    "date": {
+      "iso": "2028-09-26",
+      "datetime": {
+        "year": 2028,
+        "month": 9,
+        "day": 26
       }
     }
   },
@@ -787,6 +3055,33 @@
     }
   },
   {
+    "name": "Day after Vijaya Dasami",
+    "description": "Day after Vijaya Dasami is a state public holiday in Telangana. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/day-after-vijaya-dasami",
+    "locations": "TS",
+    "states": [
+      {
+        "id": 356033,
+        "abbrev": "TS",
+        "name": "Telangana",
+        "exception": null,
+        "iso": "in-ts"
+      }
+    ],
+    "date": {
+      "iso": "2028-09-28",
+      "datetime": {
+        "year": 2028,
+        "month": 9,
+        "day": 28
+      }
+    }
+  },
+  {
     "name": "Mahatma Gandhi Jayanti",
     "description": "Mahatma Gandhi's birthday is an annual gazetted holiday in India on October 2.",
     "type": [
@@ -802,6 +3097,33 @@
         "year": 2028,
         "month": 10,
         "day": 2
+      }
+    }
+  },
+  {
+    "name": "Nar Bahadur Bhandari's Birthday",
+    "description": "Nar Bahadur Bhandari's Birthday is a state public holiday in Sikkim. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/nar-bahadur-bhandari-s-birthday",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2028-10-05",
+      "datetime": {
+        "year": 2028,
+        "month": 10,
+        "day": 5
       }
     }
   },
@@ -822,6 +3144,60 @@
         "year": 2028,
         "month": 10,
         "day": 7
+      }
+    }
+  },
+  {
+    "name": "Karva Chauth",
+    "description": "Karva Chauth is a state public holiday in Himachal Pradesh (women employees only). This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/karva-chauth",
+    "locations": "HP (women employees only)",
+    "states": [
+      {
+        "id": 356012,
+        "abbrev": "HP",
+        "name": "Himachal Pradesh",
+        "exception": "women employees only",
+        "iso": "in-hp"
+      }
+    ],
+    "date": {
+      "iso": "2028-10-07",
+      "datetime": {
+        "year": 2028,
+        "month": 10,
+        "day": 7
+      }
+    }
+  },
+  {
+    "name": "St. Theresa Festival",
+    "description": "St. Theresa Festival is a state public holiday in Puducherry (Mahe region). This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/st-theresa-festival",
+    "locations": "PY (Mahe region)",
+    "states": [
+      {
+        "id": 356028,
+        "abbrev": "PY",
+        "name": "Puducherry",
+        "exception": "Mahe region",
+        "iso": "in-py"
+      }
+    ],
+    "date": {
+      "iso": "2028-10-15",
+      "datetime": {
+        "year": 2028,
+        "month": 10,
+        "day": 15
       }
     }
   },
@@ -866,6 +3242,33 @@
     }
   },
   {
+    "name": "Day after Bhai Phonta",
+    "description": "Day after Bhai Phonta is a state public holiday in West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/day-after-bhai-phonta",
+    "locations": "WB",
+    "states": [
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-10-20",
+      "datetime": {
+        "year": 2028,
+        "month": 10,
+        "day": 20
+      }
+    }
+  },
+  {
     "name": "Chhat Puja (Pratihar Sashthi/Surya Sashthi)",
     "description": "Chhat Puja (Pratihar Sashthi/Surya Sashthi) is a restricted holiday in India",
     "type": [
@@ -882,6 +3285,122 @@
         "year": 2028,
         "month": 10,
         "day": 23
+      }
+    }
+  },
+  {
+    "name": "Chhath Puja",
+    "description": "Chhath Puja is a state public holiday in Bihar, Chhattisgarh, Jharkhand and West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/chhath",
+    "locations": "BR, CG, JH, WB",
+    "states": [
+      {
+        "id": 356005,
+        "abbrev": "BR",
+        "name": "Bihar",
+        "exception": null,
+        "iso": "in-br"
+      },
+      {
+        "id": 356006,
+        "abbrev": "CG",
+        "name": "Chhattisgarh",
+        "exception": null,
+        "iso": "in-cg"
+      },
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-10-23",
+      "datetime": {
+        "year": 2028,
+        "month": 10,
+        "day": 23
+      }
+    }
+  },
+  {
+    "name": "Chhath Puja (Second Day)",
+    "description": "Chhath Puja (Second Day) is a state public holiday in Bihar, Jharkhand and West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/chhath-2",
+    "locations": "BR, JH, WB",
+    "states": [
+      {
+        "id": 356005,
+        "abbrev": "BR",
+        "name": "Bihar",
+        "exception": null,
+        "iso": "in-br"
+      },
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-10-24",
+      "datetime": {
+        "year": 2028,
+        "month": 10,
+        "day": 24
+      }
+    }
+  },
+  {
+    "name": "Accession Day",
+    "description": "Accession Day is a state public holiday in Jammu and Kashmir. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/accession-day",
+    "locations": "JK",
+    "states": [
+      {
+        "id": 356015,
+        "abbrev": "JK",
+        "name": "Jammu and Kashmir",
+        "exception": null,
+        "iso": "in-jk"
+      }
+    ],
+    "date": {
+      "iso": "2028-10-26",
+      "datetime": {
+        "year": 2028,
+        "month": 10,
+        "day": 26
       }
     }
   },
@@ -905,6 +3424,329 @@
     }
   },
   {
+    "name": "Sardar Vallabhbhai Patel Jayanti",
+    "description": "Sardar Vallabhbhai Patel Jayanti is a state public holiday in Gujarat. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/patel-jayanti",
+    "locations": "GJ",
+    "states": [
+      {
+        "id": 356011,
+        "abbrev": "GJ",
+        "name": "Gujarat",
+        "exception": null,
+        "iso": "in-gj"
+      }
+    ],
+    "date": {
+      "iso": "2028-10-31",
+      "datetime": {
+        "year": 2028,
+        "month": 10,
+        "day": 31
+      }
+    }
+  },
+  {
+    "name": "Haryana Day",
+    "description": "Haryana Day is a state public holiday in Haryana. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/haryana-day",
+    "locations": "HR",
+    "states": [
+      {
+        "id": 356013,
+        "abbrev": "HR",
+        "name": "Haryana",
+        "exception": null,
+        "iso": "in-hr"
+      }
+    ],
+    "date": {
+      "iso": "2028-11-01",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Kannada Rajyotsava",
+    "description": "Kannada Rajyotsava is a state public holiday in Karnataka. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/kannada-rajyotsava",
+    "locations": "KA",
+    "states": [
+      {
+        "id": 356016,
+        "abbrev": "KA",
+        "name": "Karnataka",
+        "exception": null,
+        "iso": "in-ka"
+      }
+    ],
+    "date": {
+      "iso": "2028-11-01",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Kut",
+    "description": "Kut is a state public holiday in Manipur. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/kut",
+    "locations": "MN",
+    "states": [
+      {
+        "id": 356022,
+        "abbrev": "MN",
+        "name": "Manipur",
+        "exception": null,
+        "iso": "in-mn"
+      }
+    ],
+    "date": {
+      "iso": "2028-11-01",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Puducherry Liberation Day",
+    "description": "Puducherry Liberation Day is a state public holiday in Puducherry. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/puducherry-liberation-day",
+    "locations": "PY",
+    "states": [
+      {
+        "id": 356028,
+        "abbrev": "PY",
+        "name": "Puducherry",
+        "exception": null,
+        "iso": "in-py"
+      }
+    ],
+    "date": {
+      "iso": "2028-11-01",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Guru Nanak Jayanti (provisional forecast)",
+    "description": "Provisional forecast of a recurring central-government gazetted holiday, calculated using holidays 0.104. The DoPT annual holiday order and any local moon-sighting confirmation for this year have not been verified. State and private-sector entitlements vary.",
+    "type": [
+      "National holiday"
+    ],
+    "primary_type": "Gazetted Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/guru-nanak-jayanti",
+    "locations": "Central government offices; regional and private-sector calendars vary",
+    "states": "All",
+    "date": {
+      "iso": "2028-11-02",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 2
+      }
+    }
+  },
+  {
+    "name": "Rahas Purnima (Kartik Purnima)",
+    "description": "Rahas Purnima (Kartik Purnima) is a state public holiday in Odisha. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/rahas-purnima-kartik-purnima",
+    "locations": "OD",
+    "states": [
+      {
+        "id": 356026,
+        "abbrev": "OD",
+        "name": "Odisha",
+        "exception": null,
+        "iso": "in-od"
+      }
+    ],
+    "date": {
+      "iso": "2028-11-02",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 2
+      }
+    }
+  },
+  {
+    "name": "Birsa Munda Jayanti",
+    "description": "Birsa Munda Jayanti is a state public holiday in Madhya Pradesh and West Bengal. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/birsa-munda-jayanti",
+    "locations": "MP, WB",
+    "states": [
+      {
+        "id": 356023,
+        "abbrev": "MP",
+        "name": "Madhya Pradesh",
+        "exception": null,
+        "iso": "in-mp"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2028-11-15",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 15
+      }
+    }
+  },
+  {
+    "name": "Birsa Munda Jayanti / Jharkhand Foundation Day",
+    "description": "Birsa Munda Jayanti / Jharkhand Foundation Day is a state public holiday in Jharkhand. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/birsa-munda-jayanti-jharkhand-foundation-day",
+    "locations": "JH",
+    "states": [
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      }
+    ],
+    "date": {
+      "iso": "2028-11-15",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 15
+      }
+    }
+  },
+  {
+    "name": "Kartar Singh Sarabha Martyrdom Day",
+    "description": "Kartar Singh Sarabha Martyrdom Day is a state public holiday in Punjab. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/kartar-singh-sarabha-martyrdom-day",
+    "locations": "PB",
+    "states": [
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      }
+    ],
+    "date": {
+      "iso": "2028-11-16",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 16
+      }
+    }
+  },
+  {
+    "name": "Guru Tegh Bahadur's Martyrdom Day",
+    "description": "Guru Tegh Bahadur's Martyrdom Day is a state public holiday in Punjab. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/guru-tegh-bahadur-martyrdom",
+    "locations": "PB",
+    "states": [
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      }
+    ],
+    "date": {
+      "iso": "2028-11-21",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 21
+      }
+    }
+  },
+  {
+    "name": "Seng Kut Snem",
+    "description": "Seng Kut Snem is a state public holiday in Meghalaya. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/seng-kut-snem",
+    "locations": "ML",
+    "states": [
+      {
+        "id": 356021,
+        "abbrev": "ML",
+        "name": "Meghalaya",
+        "exception": null,
+        "iso": "in-ml"
+      }
+    ],
+    "date": {
+      "iso": "2028-11-23",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 23
+      }
+    }
+  },
+  {
     "name": "Guru Tegh Bahadur's Martyrdom Day",
     "description": "Guru Tegh Bahadur's Martyrdom Day is a restricted holiday in India",
     "type": [
@@ -914,6 +3756,33 @@
     "canonical_url": "https://calendarific.com/holiday/india/guru-teg-bahadur-martyrdom-day",
     "locations": "All",
     "states": "All",
+    "date": {
+      "iso": "2028-11-24",
+      "datetime": {
+        "year": 2028,
+        "month": 11,
+        "day": 24
+      }
+    }
+  },
+  {
+    "name": "Lachit Divas",
+    "description": "Lachit Divas is a state public holiday in Assam. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/lachit-divas",
+    "locations": "AS",
+    "states": [
+      {
+        "id": 356004,
+        "abbrev": "AS",
+        "name": "Assam",
+        "exception": null,
+        "iso": "in-as"
+      }
+    ],
     "date": {
       "iso": "2028-11-24",
       "datetime": {
@@ -943,6 +3812,168 @@
     }
   },
   {
+    "name": "Indigenous Faith Day",
+    "description": "Indigenous Faith Day is a state public holiday in Arunachal Pradesh. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/indigenous-faith-day",
+    "locations": "AR",
+    "states": [
+      {
+        "id": 356003,
+        "abbrev": "AR",
+        "name": "Arunachal Pradesh",
+        "exception": null,
+        "iso": "in-ar"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-01",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Nagaland State Inauguration Day",
+    "description": "Nagaland State Inauguration Day is a state public holiday in Nagaland. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/nagaland-state-inauguration-day",
+    "locations": "NL",
+    "states": [
+      {
+        "id": 356025,
+        "abbrev": "NL",
+        "name": "Nagaland",
+        "exception": null,
+        "iso": "in-nl"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-01",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Asom Divas (Sukapha Divas)",
+    "description": "Asom Divas (Sukapha Divas) is a state public holiday in Assam. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/asom-divas-sukapha-divas",
+    "locations": "AS",
+    "states": [
+      {
+        "id": 356004,
+        "abbrev": "AS",
+        "name": "Assam",
+        "exception": null,
+        "iso": "in-as"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-02",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 2
+      }
+    }
+  },
+  {
+    "name": "Feast of St. Francis Xavier",
+    "description": "Feast of St. Francis Xavier is a state public holiday in Goa. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/feast-of-st-francis-xavier",
+    "locations": "GA",
+    "states": [
+      {
+        "id": 356010,
+        "abbrev": "GA",
+        "name": "Goa",
+        "exception": null,
+        "iso": "in-ga"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-03",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 3
+      }
+    }
+  },
+  {
+    "name": "Death Anniversary of Pa Togan Nengminja Sangma",
+    "description": "Death Anniversary of Pa Togan Nengminja Sangma is a state public holiday in Meghalaya. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/death-anniversary-of-pa-togan-nengminja-sangma",
+    "locations": "ML",
+    "states": [
+      {
+        "id": 356021,
+        "abbrev": "ML",
+        "name": "Meghalaya",
+        "exception": null,
+        "iso": "in-ml"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-12",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 12
+      }
+    }
+  },
+  {
+    "name": "Nupi Lal",
+    "description": "Nupi Lal is a state public holiday in Manipur. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/nupi-lal",
+    "locations": "MN",
+    "states": [
+      {
+        "id": 356022,
+        "abbrev": "MN",
+        "name": "Manipur",
+        "exception": null,
+        "iso": "in-mn"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-12",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 12
+      }
+    }
+  },
+  {
     "name": "First Day of Hanukkah",
     "description": "Hanukkah, also known as Chanukah or the Festival of Lights, is celebrated for 8 days between the 25th day of the month of Kislev to the second day of Tevet in the Hebrew calendar.",
     "type": [
@@ -958,6 +3989,114 @@
         "year": 2028,
         "month": 12,
         "day": 13
+      }
+    }
+  },
+  {
+    "name": "Chasok Tongnam",
+    "description": "Chasok Tongnam is a state public holiday in Sikkim. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/chasok-tongnam",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-15",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 15
+      }
+    }
+  },
+  {
+    "name": "Death Anniversary of U SoSo Tham",
+    "description": "Death Anniversary of U SoSo Tham is a state public holiday in Meghalaya. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/death-anniversary-of-u-soso-tham",
+    "locations": "ML",
+    "states": [
+      {
+        "id": 356021,
+        "abbrev": "ML",
+        "name": "Meghalaya",
+        "exception": null,
+        "iso": "in-ml"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-18",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 18
+      }
+    }
+  },
+  {
+    "name": "Guru Ghasidas Jayanti",
+    "description": "Guru Ghasidas Jayanti is a state public holiday in Chhattisgarh. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/guru-ghasidas-jayanti",
+    "locations": "CG",
+    "states": [
+      {
+        "id": 356006,
+        "abbrev": "CG",
+        "name": "Chhattisgarh",
+        "exception": null,
+        "iso": "in-cg"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-18",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 18
+      }
+    }
+  },
+  {
+    "name": "Goa Liberation Day",
+    "description": "Goa Liberation Day is a state public holiday in Goa. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/goa-liberation-day",
+    "locations": "GA",
+    "states": [
+      {
+        "id": 356010,
+        "abbrev": "GA",
+        "name": "Goa",
+        "exception": null,
+        "iso": "in-ga"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-19",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 19
       }
     }
   },
@@ -1022,6 +4161,33 @@
     }
   },
   {
+    "name": "Christmas Eve",
+    "description": "Christmas Eve is a state public holiday in Mizoram. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/christmas-eve",
+    "locations": "MZ",
+    "states": [
+      {
+        "id": 356024,
+        "abbrev": "MZ",
+        "name": "Mizoram",
+        "exception": null,
+        "iso": "in-mz"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-24",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 24
+      }
+    }
+  },
+  {
     "name": "Christmas",
     "description": "Many Christians celebrate Christmas Day, which is a gazetted holiday in India, on December 25 each year.",
     "type": [
@@ -1037,6 +4203,60 @@
         "year": 2028,
         "month": 12,
         "day": 25
+      }
+    }
+  },
+  {
+    "name": "Death Anniversary of U Kiang Nongbah",
+    "description": "Death Anniversary of U Kiang Nongbah is a state public holiday in Meghalaya. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/death-anniversary-of-u-kiang-nongbah",
+    "locations": "ML",
+    "states": [
+      {
+        "id": 356021,
+        "abbrev": "ML",
+        "name": "Meghalaya",
+        "exception": null,
+        "iso": "in-ml"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-30",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 30
+      }
+    }
+  },
+  {
+    "name": "Tamu Lochar",
+    "description": "Tamu Lochar is a state public holiday in Sikkim. This is a projected date: the state government has not yet published its 2028 holiday list.",
+    "type": [
+      "Local holiday"
+    ],
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/tamu-lochar",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2028-12-30",
+      "datetime": {
+        "year": 2028,
+        "month": 12,
+        "day": 30
       }
     }
   },
@@ -1060,78 +4280,29 @@
     }
   },
   {
-    "name": "Mahavir Jayanti (provisional forecast)",
-    "description": "Provisional forecast of a recurring central-government gazetted holiday, calculated using holidays 0.104. The DoPT annual holiday order and any local moon-sighting confirmation for this year have not been verified. State and private-sector entitlements vary.",
+    "name": "New Year's Eve",
+    "description": "New Year's Eve is a state public holiday in Mizoram. This is a projected date: the state government has not yet published its 2028 holiday list.",
     "type": [
-      "National holiday"
+      "Local holiday"
     ],
-    "primary_type": "Gazetted Holiday",
-    "canonical_url": "https://calendarific.com/holiday/india/mahavir-jayanti",
-    "locations": "Central government offices; regional and private-sector calendars vary",
-    "states": "All",
-    "date": {
-      "iso": "2028-04-07",
-      "datetime": {
-        "year": 2028,
-        "month": 4,
-        "day": 7
+    "primary_type": "State Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/new-year-eve",
+    "locations": "MZ",
+    "states": [
+      {
+        "id": 356024,
+        "abbrev": "MZ",
+        "name": "Mizoram",
+        "exception": null,
+        "iso": "in-mz"
       }
-    }
-  },
-  {
-    "name": "Buddha Purnima (provisional forecast)",
-    "description": "Provisional forecast of a recurring central-government gazetted holiday, calculated using holidays 0.104. The DoPT annual holiday order and any local moon-sighting confirmation for this year have not been verified. State and private-sector entitlements vary.",
-    "type": [
-      "National holiday"
     ],
-    "primary_type": "Gazetted Holiday",
-    "canonical_url": "https://calendarific.com/holiday/india/buddha-purnima",
-    "locations": "Central government offices; regional and private-sector calendars vary",
-    "states": "All",
     "date": {
-      "iso": "2028-05-08",
+      "iso": "2028-12-31",
       "datetime": {
         "year": 2028,
-        "month": 5,
-        "day": 8
-      }
-    }
-  },
-  {
-    "name": "Guru Nanak Jayanti (provisional forecast)",
-    "description": "Provisional forecast of a recurring central-government gazetted holiday, calculated using holidays 0.104. The DoPT annual holiday order and any local moon-sighting confirmation for this year have not been verified. State and private-sector entitlements vary.",
-    "type": [
-      "National holiday"
-    ],
-    "primary_type": "Gazetted Holiday",
-    "canonical_url": "https://calendarific.com/holiday/india/guru-nanak-jayanti",
-    "locations": "Central government offices; regional and private-sector calendars vary",
-    "states": "All",
-    "date": {
-      "iso": "2028-11-02",
-      "datetime": {
-        "year": 2028,
-        "month": 11,
-        "day": 2
-      }
-    }
-  },
-  {
-    "name": "Milad un-Nabi (provisional forecast)",
-    "description": "Provisional forecast of a recurring central-government gazetted holiday, calculated using holidays 0.104. The DoPT annual holiday order and any local moon-sighting confirmation for this year have not been verified. State and private-sector entitlements vary.",
-    "type": [
-      "National holiday"
-    ],
-    "primary_type": "Gazetted Holiday",
-    "canonical_url": "https://calendarific.com/holiday/india/milad-un-nabi",
-    "locations": "Central government offices; regional and private-sector calendars vary",
-    "states": "All",
-    "date": {
-      "iso": "2028-08-04",
-      "datetime": {
-        "year": 2028,
-        "month": 8,
-        "day": 4
+        "month": 12,
+        "day": 31
       }
     }
   }
