@@ -230,6 +230,60 @@
     }
   },
   {
+    "name": "Sohrai",
+    "description": "Sohrai is a day off for government staff in Jharkhand, India on Tuesday, 12 January 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/sohrai",
+    "locations": "JH",
+    "states": [
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      }
+    ],
+    "date": {
+      "iso": "2027-01-12",
+      "datetime": {
+        "year": 2027,
+        "month": 1,
+        "day": 12
+      }
+    }
+  },
+  {
+    "name": "Sohrai (Khuntav)",
+    "description": "Sohrai (Khuntav) is a day off for government staff in Jharkhand, India on Wednesday, 13 January 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/sohrai-khuntav",
+    "locations": "JH",
+    "states": [
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      }
+    ],
+    "date": {
+      "iso": "2027-01-13",
+      "datetime": {
+        "year": 2027,
+        "month": 1,
+        "day": 13
+      }
+    }
+  },
+  {
     "name": "Makar Sankranti",
     "description": "Makar Sankranti is a state public holiday in Arunachal Pradesh, Gujarat, Odisha and Uttar Pradesh.",
     "type": [
@@ -266,6 +320,40 @@
         "name": "Uttar Pradesh",
         "exception": null,
         "iso": "in-up"
+      }
+    ],
+    "date": {
+      "iso": "2027-01-14",
+      "datetime": {
+        "year": 2027,
+        "month": 1,
+        "day": 14
+      }
+    }
+  },
+  {
+    "name": "Bhogi",
+    "description": "Bhogi is a day off for government staff in Andhra Pradesh, Telangana, India on Thursday, 14 January 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/bhogi",
+    "locations": "AP, TS",
+    "states": [
+      {
+        "id": 356002,
+        "abbrev": "AP",
+        "name": "Andhra Pradesh",
+        "exception": null,
+        "iso": "in-ap"
+      },
+      {
+        "id": 356033,
+        "abbrev": "TS",
+        "name": "Telangana",
+        "exception": null,
+        "iso": "in-ts"
       }
     ],
     "date": {
@@ -408,6 +496,33 @@
         "name": "Tamil Nadu",
         "exception": null,
         "iso": "in-tn"
+      }
+    ],
+    "date": {
+      "iso": "2027-01-16",
+      "datetime": {
+        "year": 2027,
+        "month": 1,
+        "day": 16
+      }
+    }
+  },
+  {
+    "name": "Kanuma",
+    "description": "Kanuma is a day off for government staff in Andhra Pradesh, India on Saturday, 16 January 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/kanuma",
+    "locations": "AP",
+    "states": [
+      {
+        "id": 356002,
+        "abbrev": "AP",
+        "name": "Andhra Pradesh",
+        "exception": null,
+        "iso": "in-ap"
       }
     ],
     "date": {
@@ -631,6 +746,33 @@
         "name": "Odisha",
         "exception": null,
         "iso": "in-od"
+      }
+    ],
+    "date": {
+      "iso": "2027-01-23",
+      "datetime": {
+        "year": 2027,
+        "month": 1,
+        "day": 23
+      }
+    }
+  },
+  {
+    "name": "Subhash Chandra Bose Jayanti",
+    "description": "Subhash Chandra Bose Jayanti is a day off for government staff in Jharkhand, India on Saturday, 23 January 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/subhash-chandra-bose-jayanti",
+    "locations": "JH",
+    "states": [
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
       }
     ],
     "date": {
@@ -989,6 +1131,33 @@
     }
   },
   {
+    "name": "Ali Aye Ligang",
+    "description": "Ali Aye Ligang is a day off for government staff in Assam, India on Wednesday, 17 February 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/ali-aye-ligang",
+    "locations": "AS",
+    "states": [
+      {
+        "id": 356004,
+        "abbrev": "AS",
+        "name": "Assam",
+        "exception": null,
+        "iso": "in-as"
+      }
+    ],
+    "date": {
+      "iso": "2027-02-17",
+      "datetime": {
+        "year": 2027,
+        "month": 2,
+        "day": 17
+      }
+    }
+  },
+  {
     "name": "Shivaji Jayanti",
     "description": "Shivaji Jayanti is a restricted holiday in India",
     "type": [
@@ -1212,6 +1381,33 @@
     }
   },
   {
+    "name": "Bhumchu",
+    "description": "Bhumchu is a day off for government staff in Sikkim, India on Saturday, 20 February 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/bhumchu",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-02-20",
+      "datetime": {
+        "year": 2027,
+        "month": 2,
+        "day": 20
+      }
+    }
+  },
+  {
     "name": "Nyokum Yullo",
     "description": "Nyokum Yullo is a state public holiday in Arunachal Pradesh (Itanagar Capital Complex).",
     "type": [
@@ -1235,6 +1431,52 @@
         "year": 2027,
         "month": 2,
         "day": 26
+      }
+    }
+  },
+  {
+    "name": "Akhil Sikkim Khas Chettri Bahun Kalyan Sangh's Foundation Day",
+    "description": "Akhil Sikkim Khas Chettri Bahun Kalyan Sangh's Foundation Day is a day off for government staff in Sikkim, India on Friday, 26 February 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/akhil-sikkim-khas-chettri-bahun-kalyan-sangh-s-foundation-day",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-02-26",
+      "datetime": {
+        "year": 2027,
+        "month": 2,
+        "day": 26
+      }
+    }
+  },
+  {
+    "name": "Fourth Saturday Bank Holiday",
+    "description": "Fourth Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 27 February 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/fourth-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-02-27",
+      "datetime": {
+        "year": 2027,
+        "month": 2,
+        "day": 27
       }
     }
   },
@@ -1328,6 +1570,52 @@
         "year": 2027,
         "month": 3,
         "day": 10
+      }
+    }
+  },
+  {
+    "name": "Day after Eid al-Fitr",
+    "description": "Day after Eid al-Fitr is a day off for government staff in Telangana, India on Thursday, 11 March 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/day-after-eid-al-fitr",
+    "locations": "TS",
+    "states": [
+      {
+        "id": 356033,
+        "abbrev": "TS",
+        "name": "Telangana",
+        "exception": null,
+        "iso": "in-ts"
+      }
+    ],
+    "date": {
+      "iso": "2027-03-11",
+      "datetime": {
+        "year": 2027,
+        "month": 3,
+        "day": 11
+      }
+    }
+  },
+  {
+    "name": "Second Saturday Bank Holiday",
+    "description": "Second Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 13 March 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/second-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-03-13",
+      "datetime": {
+        "year": 2027,
+        "month": 3,
+        "day": 13
       }
     }
   },
@@ -1752,6 +2040,25 @@
     }
   },
   {
+    "name": "Fourth Saturday Bank Holiday",
+    "description": "Fourth Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 27 March 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/fourth-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-03-27",
+      "datetime": {
+        "year": 2027,
+        "month": 3,
+        "day": 27
+      }
+    }
+  },
+  {
     "name": "Easter Day",
     "description": "Easter Sunday commemorates Jesus Christ's resurrection, according to Christian belief.",
     "type": [
@@ -1821,6 +2128,212 @@
         "year": 2027,
         "month": 4,
         "day": 1
+      }
+    }
+  },
+  {
+    "name": "Annual Closing of Bank Accounts",
+    "description": "Annual Closing of Bank Accounts is a bank holiday (banks are closed) in Andhra Pradesh, Bihar, Chhattisgarh, Goa, Jharkhand, Karnataka, Manipur, Nagaland, Punjab, Puducherry, Tamil Nadu, Telangana, Uttarakhand, Uttar Pradesh, West Bengal, India on Thursday, 1 April 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/annual-closing-of-bank-accounts",
+    "locations": "AP, BR, CG, GA, JH, KA, MN, NL, PB, PY, TN, TS, UK, UP, WB",
+    "states": [
+      {
+        "id": 356002,
+        "abbrev": "AP",
+        "name": "Andhra Pradesh",
+        "exception": null,
+        "iso": "in-ap"
+      },
+      {
+        "id": 356005,
+        "abbrev": "BR",
+        "name": "Bihar",
+        "exception": null,
+        "iso": "in-br"
+      },
+      {
+        "id": 356006,
+        "abbrev": "CG",
+        "name": "Chhattisgarh",
+        "exception": null,
+        "iso": "in-cg"
+      },
+      {
+        "id": 356010,
+        "abbrev": "GA",
+        "name": "Goa",
+        "exception": null,
+        "iso": "in-ga"
+      },
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      },
+      {
+        "id": 356016,
+        "abbrev": "KA",
+        "name": "Karnataka",
+        "exception": null,
+        "iso": "in-ka"
+      },
+      {
+        "id": 356022,
+        "abbrev": "MN",
+        "name": "Manipur",
+        "exception": null,
+        "iso": "in-mn"
+      },
+      {
+        "id": 356025,
+        "abbrev": "NL",
+        "name": "Nagaland",
+        "exception": null,
+        "iso": "in-nl"
+      },
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      },
+      {
+        "id": 356028,
+        "abbrev": "PY",
+        "name": "Puducherry",
+        "exception": null,
+        "iso": "in-py"
+      },
+      {
+        "id": 356031,
+        "abbrev": "TN",
+        "name": "Tamil Nadu",
+        "exception": null,
+        "iso": "in-tn"
+      },
+      {
+        "id": 356033,
+        "abbrev": "TS",
+        "name": "Telangana",
+        "exception": null,
+        "iso": "in-ts"
+      },
+      {
+        "id": 356034,
+        "abbrev": "UK",
+        "name": "Uttarakhand",
+        "exception": null,
+        "iso": "in-uk"
+      },
+      {
+        "id": 356035,
+        "abbrev": "UP",
+        "name": "Uttar Pradesh",
+        "exception": null,
+        "iso": "in-up"
+      },
+      {
+        "id": 356036,
+        "abbrev": "WB",
+        "name": "West Bengal",
+        "exception": null,
+        "iso": "in-wb"
+      }
+    ],
+    "date": {
+      "iso": "2027-04-01",
+      "datetime": {
+        "year": 2027,
+        "month": 4,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Annual Bank Accounts Closing",
+    "description": "Annual Bank Accounts Closing is a bank holiday (banks are closed) in Gujarat, India on Thursday, 1 April 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/annual-bank-accounts-closing",
+    "locations": "GJ",
+    "states": [
+      {
+        "id": 356011,
+        "abbrev": "GJ",
+        "name": "Gujarat",
+        "exception": null,
+        "iso": "in-gj"
+      }
+    ],
+    "date": {
+      "iso": "2027-04-01",
+      "datetime": {
+        "year": 2027,
+        "month": 4,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Annual Closing of Accounts for Commercial and Co-operative Banks",
+    "description": "Annual Closing of Accounts for Commercial and Co-operative Banks is a bank holiday (banks are closed) in Kerala, India on Thursday, 1 April 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/annual-closing-of-accounts-for-commercial-and-co-operative-banks",
+    "locations": "KL",
+    "states": [
+      {
+        "id": 356017,
+        "abbrev": "KL",
+        "name": "Kerala",
+        "exception": null,
+        "iso": "in-kl"
+      }
+    ],
+    "date": {
+      "iso": "2027-04-01",
+      "datetime": {
+        "year": 2027,
+        "month": 4,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Bhakt Mata Karma Jayanti",
+    "description": "Bhakt Mata Karma Jayanti is a day off for government staff in Chhattisgarh, India on Friday, 2 April 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/bhakt-mata-karma-jayanti",
+    "locations": "CG",
+    "states": [
+      {
+        "id": 356006,
+        "abbrev": "CG",
+        "name": "Chhattisgarh",
+        "exception": null,
+        "iso": "in-cg"
+      }
+    ],
+    "date": {
+      "iso": "2027-04-02",
+      "datetime": {
+        "year": 2027,
+        "month": 4,
+        "day": 2
       }
     }
   },
@@ -2037,6 +2550,33 @@
         "year": 2027,
         "month": 4,
         "day": 8
+      }
+    }
+  },
+  {
+    "name": "Sarhul (Phulkhonsi)",
+    "description": "Sarhul (Phulkhonsi) is a day off for government staff in Jharkhand, India on Saturday, 10 April 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/sarhul-phulkhonsi",
+    "locations": "JH",
+    "states": [
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      }
+    ],
+    "date": {
+      "iso": "2027-04-10",
+      "datetime": {
+        "year": 2027,
+        "month": 4,
+        "day": 10
       }
     }
   },
@@ -2732,6 +3272,25 @@
     }
   },
   {
+    "name": "Fourth Saturday Bank Holiday",
+    "description": "Fourth Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 24 April 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/fourth-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-04-24",
+      "datetime": {
+        "year": 2027,
+        "month": 4,
+        "day": 24
+      }
+    }
+  },
+  {
     "name": "International Worker's Day",
     "description": "",
     "type": [
@@ -3128,6 +3687,25 @@
     }
   },
   {
+    "name": "Fourth Saturday Bank Holiday",
+    "description": "Fourth Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 22 May 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/fourth-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-05-22",
+      "datetime": {
+        "year": 2027,
+        "month": 5,
+        "day": 22
+      }
+    }
+  },
+  {
     "name": "Kazi Nazrul Islam Jayanti",
     "description": "Kazi Nazrul Islam Jayanti is a state public holiday in Tripura. This is a projected date: the state government has not yet published its 2027 holiday list.",
     "type": [
@@ -3178,6 +3756,79 @@
         "year": 2027,
         "month": 6,
         "day": 4
+      }
+    }
+  },
+  {
+    "name": "Maharana Pratap Jayanti",
+    "description": "Maharana Pratap Jayanti is a day off for government staff in Himachal Pradesh, India on Monday, 7 June 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/maharana-pratap-jayanti",
+    "locations": "HP",
+    "states": [
+      {
+        "id": 356012,
+        "abbrev": "HP",
+        "name": "Himachal Pradesh",
+        "exception": null,
+        "iso": "in-hp"
+      }
+    ],
+    "date": {
+      "iso": "2027-06-07",
+      "datetime": {
+        "year": 2027,
+        "month": 6,
+        "day": 7
+      }
+    }
+  },
+  {
+    "name": "Martyrdom Day of Sri Guru Arjun Dev Ji",
+    "description": "Martyrdom Day of Sri Guru Arjun Dev Ji is a day off for government staff in Punjab, India on Tuesday, 8 June 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/martyrdom-day-of-sri-guru-arjun-dev-ji",
+    "locations": "PB",
+    "states": [
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      }
+    ],
+    "date": {
+      "iso": "2027-06-08",
+      "datetime": {
+        "year": 2027,
+        "month": 6,
+        "day": 8
+      }
+    }
+  },
+  {
+    "name": "Second Saturday Bank Holiday",
+    "description": "Second Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 12 June 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/second-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-06-12",
+      "datetime": {
+        "year": 2027,
+        "month": 6,
+        "day": 12
       }
     }
   },
@@ -3391,6 +4042,33 @@
     }
   },
   {
+    "name": "Saga Dawa",
+    "description": "Saga Dawa is a day off for government staff in Sikkim, India on Friday, 18 June 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/saga-dawa",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-06-18",
+      "datetime": {
+        "year": 2027,
+        "month": 6,
+        "day": 18
+      }
+    }
+  },
+  {
     "name": "Father's Day",
     "description": "Father's Day celebrates fatherhood and male parenting on different dates worldwide.",
     "type": [
@@ -3455,6 +4133,25 @@
         "year": 2027,
         "month": 6,
         "day": 22
+      }
+    }
+  },
+  {
+    "name": "Fourth Saturday Bank Holiday",
+    "description": "Fourth Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 26 June 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/fourth-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-06-26",
+      "datetime": {
+        "year": 2027,
+        "month": 6,
+        "day": 26
       }
     }
   },
@@ -3621,6 +4318,25 @@
     }
   },
   {
+    "name": "Second Saturday Bank Holiday",
+    "description": "Second Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 10 July 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/second-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-07-10",
+      "datetime": {
+        "year": 2027,
+        "month": 7,
+        "day": 10
+      }
+    }
+  },
+  {
     "name": "Behdienkhlam",
     "description": "Behdienkhlam is a state public holiday in Meghalaya.",
     "type": [
@@ -3709,6 +4425,25 @@
     }
   },
   {
+    "name": "Fourth Saturday Bank Holiday",
+    "description": "Fourth Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 24 July 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/fourth-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-07-24",
+      "datetime": {
+        "year": 2027,
+        "month": 7,
+        "day": 24
+      }
+    }
+  },
+  {
     "name": "Chehlum",
     "description": "Chehlum is a state public holiday in Bihar. The date depends on the sighting of the moon and may change.",
     "type": [
@@ -3763,6 +4498,33 @@
     }
   },
   {
+    "name": "Martyrdom Day of Shaheed Udham Singh",
+    "description": "Martyrdom Day of Shaheed Udham Singh is a day off for government staff in Punjab, India on Saturday, 31 July 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/martyrdom-day-of-shaheed-udham-singh",
+    "locations": "PB",
+    "states": [
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      }
+    ],
+    "date": {
+      "iso": "2027-07-31",
+      "datetime": {
+        "year": 2027,
+        "month": 7,
+        "day": 31
+      }
+    }
+  },
+  {
     "name": "Friendship Day",
     "description": "For many Indian people, the first Sunday of August is dedicated to celebrating their best friends.",
     "type": [
@@ -3805,6 +4567,87 @@
         "year": 2027,
         "month": 8,
         "day": 2
+      }
+    }
+  },
+  {
+    "name": "Hareli",
+    "description": "Hareli is a day off for government staff in Chhattisgarh, India on Monday, 2 August 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/hareli",
+    "locations": "CG",
+    "states": [
+      {
+        "id": 356006,
+        "abbrev": "CG",
+        "name": "Chhattisgarh",
+        "exception": null,
+        "iso": "in-cg"
+      }
+    ],
+    "date": {
+      "iso": "2027-08-02",
+      "datetime": {
+        "year": 2027,
+        "month": 8,
+        "day": 2
+      }
+    }
+  },
+  {
+    "name": "Bonalu",
+    "description": "Bonalu is a day off for government staff in Telangana, India on Monday, 2 August 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/bonalu",
+    "locations": "TS",
+    "states": [
+      {
+        "id": 356033,
+        "abbrev": "TS",
+        "name": "Telangana",
+        "exception": null,
+        "iso": "in-ts"
+      }
+    ],
+    "date": {
+      "iso": "2027-08-02",
+      "datetime": {
+        "year": 2027,
+        "month": 8,
+        "day": 2
+      }
+    }
+  },
+  {
+    "name": "Drukpa Tshe-zi",
+    "description": "Drukpa Tshe-zi is a day off for government staff in Sikkim, India on Friday, 6 August 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/drukpa-tshe-zi",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-08-06",
+      "datetime": {
+        "year": 2027,
+        "month": 8,
+        "day": 6
       }
     }
   },
@@ -3870,6 +4713,60 @@
     }
   },
   {
+    "name": "World Tribal Day (Adivasi Diwas)",
+    "description": "World Tribal Day (Adivasi Diwas) is a day off for government staff in Jharkhand, India on Monday, 9 August 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/world-tribal-day-adivasi-diwas",
+    "locations": "JH",
+    "states": [
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
+      }
+    ],
+    "date": {
+      "iso": "2027-08-09",
+      "datetime": {
+        "year": 2027,
+        "month": 8,
+        "day": 9
+      }
+    }
+  },
+  {
+    "name": "Guru Rimpoche's Thungkar Tshechu",
+    "description": "Guru Rimpoche's Thungkar Tshechu is a day off for government staff in Sikkim, India on Wednesday, 11 August 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/guru-rimpoche-s-thungkar-tshechu",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-08-11",
+      "datetime": {
+        "year": 2027,
+        "month": 8,
+        "day": 11
+      }
+    }
+  },
+  {
     "name": "Patriots' Day",
     "description": "Patriots' Day is a state public holiday in Manipur.",
     "type": [
@@ -3885,6 +4782,33 @@
         "name": "Manipur",
         "exception": null,
         "iso": "in-mn"
+      }
+    ],
+    "date": {
+      "iso": "2027-08-13",
+      "datetime": {
+        "year": 2027,
+        "month": 8,
+        "day": 13
+      }
+    }
+  },
+  {
+    "name": "Vara Lakshmi Vratham",
+    "description": "Vara Lakshmi Vratham is a day off for government staff in Andhra Pradesh, India on Friday, 13 August 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/vara-lakshmi-vratham",
+    "locations": "AP",
+    "states": [
+      {
+        "id": 356002,
+        "abbrev": "AP",
+        "name": "Andhra Pradesh",
+        "exception": null,
+        "iso": "in-ap"
       }
     ],
     "date": {
@@ -4282,6 +5206,33 @@
     }
   },
   {
+    "name": "Sri Krishnashtami",
+    "description": "Sri Krishnashtami is a day off for government staff in Andhra Pradesh, India on Tuesday, 24 August 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/sri-krishnashtami",
+    "locations": "AP",
+    "states": [
+      {
+        "id": 356002,
+        "abbrev": "AP",
+        "name": "Andhra Pradesh",
+        "exception": null,
+        "iso": "in-ap"
+      }
+    ],
+    "date": {
+      "iso": "2027-08-24",
+      "datetime": {
+        "year": 2027,
+        "month": 8,
+        "day": 24
+      }
+    }
+  },
+  {
     "name": "Janmashtami",
     "description": "Krishna Janmashtami is a Hindu festival that celebrates the birth of Krishna, the eighth incarnation of the god Vishnu. It is celebrated on the eighth day of the Hindu month of Bhadrava (Bhadrapada), which is usually in August or September.",
     "type": [
@@ -4318,6 +5269,33 @@
         "year": 2027,
         "month": 8,
         "day": 25
+      }
+    }
+  },
+  {
+    "name": "Sri Krishna Ashtami",
+    "description": "Sri Krishna Ashtami is a day off for government staff in Telangana, India on Thursday, 26 August 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/sri-krishna-ashtami",
+    "locations": "TS",
+    "states": [
+      {
+        "id": 356033,
+        "abbrev": "TS",
+        "name": "Telangana",
+        "exception": null,
+        "iso": "in-ts"
+      }
+    ],
+    "date": {
+      "iso": "2027-08-26",
+      "datetime": {
+        "year": 2027,
+        "month": 8,
+        "day": 26
       }
     }
   },
@@ -4850,6 +5828,33 @@
     }
   },
   {
+    "name": "Pang Lhabsol",
+    "description": "Pang Lhabsol is a day off for government staff in Sikkim, India on Wednesday, 15 September 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/pang-lhabsol",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-09-15",
+      "datetime": {
+        "year": 2027,
+        "month": 9,
+        "day": 15
+      }
+    }
+  },
+  {
     "name": "Sree Narayana Guru Samadhi",
     "description": "Sree Narayana Guru Samadhi is a state public holiday in Kerala.",
     "type": [
@@ -4953,6 +5958,25 @@
     }
   },
   {
+    "name": "Fourth Saturday Bank Holiday",
+    "description": "Fourth Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 25 September 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/fourth-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-09-25",
+      "datetime": {
+        "year": 2027,
+        "month": 9,
+        "day": 25
+      }
+    }
+  },
+  {
     "name": "First Day of Sharad Navratri",
     "description": "First Day of Sharad Navratri is a observance and Hindu holiday in India",
     "type": [
@@ -5042,6 +6066,33 @@
         "name": "Manipur",
         "exception": null,
         "iso": "in-mn"
+      }
+    ],
+    "date": {
+      "iso": "2027-10-01",
+      "datetime": {
+        "year": 2027,
+        "month": 10,
+        "day": 1
+      }
+    }
+  },
+  {
+    "name": "Sharadiya Navratra (Kalash Sthapana)",
+    "description": "Sharadiya Navratra (Kalash Sthapana) is a day off for government staff in Jharkhand, India on Friday, 1 October 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/sharadiya-navratra-kalash-sthapana",
+    "locations": "JH",
+    "states": [
+      {
+        "id": 356014,
+        "abbrev": "JH",
+        "name": "Jharkhand",
+        "exception": null,
+        "iso": "in-jh"
       }
     ],
     "date": {
@@ -5195,6 +6246,33 @@
     }
   },
   {
+    "name": "Saddula Bathukamma / Durgashtami",
+    "description": "Saddula Bathukamma / Durgashtami is a day off for government staff in Telangana, India on Thursday, 7 October 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/saddula-bathukamma-durgashtami",
+    "locations": "TS",
+    "states": [
+      {
+        "id": 356033,
+        "abbrev": "TS",
+        "name": "Telangana",
+        "exception": null,
+        "iso": "in-ts"
+      }
+    ],
+    "date": {
+      "iso": "2027-10-07",
+      "datetime": {
+        "year": 2027,
+        "month": 10,
+        "day": 7
+      }
+    }
+  },
+  {
     "name": "Saraswati Puja / Ayudha Puja",
     "description": "Saraswati Puja / Ayudha Puja is a state public holiday in Puducherry (Puducherry and Karaikal regions).",
     "type": [
@@ -5306,6 +6384,60 @@
         "name": "Uttar Pradesh",
         "exception": null,
         "iso": "in-up"
+      }
+    ],
+    "date": {
+      "iso": "2027-10-08",
+      "datetime": {
+        "year": 2027,
+        "month": 10,
+        "day": 8
+      }
+    }
+  },
+  {
+    "name": "Durga Puja (Maha Navami)",
+    "description": "Durga Puja (Maha Navami) is a day off for government staff in Assam, India on Friday, 8 October 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/durga-puja-maha-navami",
+    "locations": "AS",
+    "states": [
+      {
+        "id": 356004,
+        "abbrev": "AS",
+        "name": "Assam",
+        "exception": null,
+        "iso": "in-as"
+      }
+    ],
+    "date": {
+      "iso": "2027-10-08",
+      "datetime": {
+        "year": 2027,
+        "month": 10,
+        "day": 8
+      }
+    }
+  },
+  {
+    "name": "Durga Puja (Dasain)",
+    "description": "Durga Puja (Dasain) is a day off for government staff in Sikkim, India on Friday, 8 October 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/durga-puja-dasain",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
       }
     ],
     "date": {
@@ -5433,6 +6565,87 @@
     }
   },
   {
+    "name": "Durga Puja (Dasain)",
+    "description": "Durga Puja (Dasain) is a day off for government staff in Sikkim, India on Sunday, 10 October 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/durga-puja-dasain",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-10-10",
+      "datetime": {
+        "year": 2027,
+        "month": 10,
+        "day": 10
+      }
+    }
+  },
+  {
+    "name": "Durga Puja (Dasain)",
+    "description": "Durga Puja (Dasain) is a day off for government staff in Sikkim, India on Monday, 11 October 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/durga-puja-dasain",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-10-11",
+      "datetime": {
+        "year": 2027,
+        "month": 10,
+        "day": 11
+      }
+    }
+  },
+  {
+    "name": "Durga Puja (Dasain)",
+    "description": "Durga Puja (Dasain) is a day off for government staff in Sikkim, India on Tuesday, 12 October 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/durga-puja-dasain",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-10-12",
+      "datetime": {
+        "year": 2027,
+        "month": 10,
+        "day": 12
+      }
+    }
+  },
+  {
     "name": "Kumar Purnima",
     "description": "Kumar Purnima is a state public holiday in Odisha.",
     "type": [
@@ -5541,6 +6754,33 @@
     }
   },
   {
+    "name": "Maharishi Valmiki Jayanti",
+    "description": "Maharishi Valmiki Jayanti is a day off for government staff in Uttarakhand, India on Friday, 15 October 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/valmiki-jayanti",
+    "locations": "UK",
+    "states": [
+      {
+        "id": 356034,
+        "abbrev": "UK",
+        "name": "Uttarakhand",
+        "exception": null,
+        "iso": "in-uk"
+      }
+    ],
+    "date": {
+      "iso": "2027-10-15",
+      "datetime": {
+        "year": 2027,
+        "month": 10,
+        "day": 15
+      }
+    }
+  },
+  {
     "name": "Karaka Chaturthi (Karva Chauth)",
     "description": "Karwa Chauth is an annual one-day festival that honors the Hindu god Shiva and goddess Parvati. It is celebrated by all married Hindu women on the fourth day after the full moon in the Hindu month of Kartik, which is usually in October.",
     "type": [
@@ -5557,6 +6797,25 @@
         "year": 2027,
         "month": 10,
         "day": 18
+      }
+    }
+  },
+  {
+    "name": "Fourth Saturday Bank Holiday",
+    "description": "Fourth Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 23 October 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/fourth-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-10-23",
+      "datetime": {
+        "year": 2027,
+        "month": 10,
+        "day": 23
       }
     }
   },
@@ -5718,6 +6977,33 @@
         "name": "Gujarat",
         "exception": null,
         "iso": "in-gj"
+      }
+    ],
+    "date": {
+      "iso": "2027-10-30",
+      "datetime": {
+        "year": 2027,
+        "month": 10,
+        "day": 30
+      }
+    }
+  },
+  {
+    "name": "Vishwakarma Day",
+    "description": "Vishwakarma Day is a day off for government staff in Punjab, India on Saturday, 30 October 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/vishwakarma-day",
+    "locations": "PB",
+    "states": [
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
       }
     ],
     "date": {
@@ -6182,6 +7468,33 @@
     }
   },
   {
+    "name": "Igas-Bagwal",
+    "description": "Igas-Bagwal is a day off for government staff in Uttarakhand, India on Wednesday, 10 November 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/igas-bagwal",
+    "locations": "UK",
+    "states": [
+      {
+        "id": 356034,
+        "abbrev": "UK",
+        "name": "Uttarakhand",
+        "exception": null,
+        "iso": "in-uk"
+      }
+    ],
+    "date": {
+      "iso": "2027-11-10",
+      "datetime": {
+        "year": 2027,
+        "month": 11,
+        "day": 10
+      }
+    }
+  },
+  {
     "name": "Wangala Festival",
     "description": "Wangala Festival is a state public holiday in Meghalaya.",
     "type": [
@@ -6205,6 +7518,25 @@
         "year": 2027,
         "month": 11,
         "day": 12
+      }
+    }
+  },
+  {
+    "name": "Second Saturday Bank Holiday",
+    "description": "Second Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 13 November 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/second-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-11-13",
+      "datetime": {
+        "year": 2027,
+        "month": 11,
+        "day": 13
       }
     }
   },
@@ -6443,6 +7775,25 @@
     }
   },
   {
+    "name": "Fourth Saturday Bank Holiday",
+    "description": "Fourth Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 27 November 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/fourth-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-11-27",
+      "datetime": {
+        "year": 2027,
+        "month": 11,
+        "day": 27
+      }
+    }
+  },
+  {
     "name": "Indigenous Faith Day",
     "description": "Indigenous Faith Day is a state public holiday in Arunachal Pradesh.",
     "type": [
@@ -6578,6 +7929,25 @@
     }
   },
   {
+    "name": "Second Saturday Bank Holiday",
+    "description": "Second Saturday Bank Holiday is a bank holiday (banks are closed) in India on Saturday, 11 December 2027.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Bank Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/second-saturday-bank-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2027-12-11",
+      "datetime": {
+        "year": 2027,
+        "month": 12,
+        "day": 11
+      }
+    }
+  },
+  {
     "name": "Hazarat Ali's Birthday",
     "description": "Hazarat Ali's Birthday is a restricted holiday in India",
     "type": [
@@ -6674,6 +8044,33 @@
         "year": 2027,
         "month": 12,
         "day": 12
+      }
+    }
+  },
+  {
+    "name": "Puhgal Parim",
+    "description": "Puhgal Parim is a day off for government staff in Sikkim, India on Monday, 13 December 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/puhgal-parim",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-12-13",
+      "datetime": {
+        "year": 2027,
+        "month": 12,
+        "day": 13
       }
     }
   },
@@ -6946,6 +8343,33 @@
     }
   },
   {
+    "name": "Kagyed Dance",
+    "description": "Kagyed Dance is a day off for government staff in Sikkim, India on Sunday, 26 December 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/kagyed-dance",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-12-26",
+      "datetime": {
+        "year": 2027,
+        "month": 12,
+        "day": 26
+      }
+    }
+  },
+  {
     "name": "Christmas Holiday",
     "description": "Christmas Holiday is a state public holiday in Meghalaya and Mizoram.",
     "type": [
@@ -7003,6 +8427,87 @@
         "year": 2027,
         "month": 12,
         "day": 28
+      }
+    }
+  },
+  {
+    "name": "Shaheedi Sabha, Shri Fatehgarh Sahib",
+    "description": "Shaheedi Sabha, Shri Fatehgarh Sahib is a day off for government staff in Punjab, India on Tuesday, 28 December 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/shaheedi-sabha-shri-fatehgarh-sahib",
+    "locations": "PB",
+    "states": [
+      {
+        "id": 356027,
+        "abbrev": "PB",
+        "name": "Punjab",
+        "exception": null,
+        "iso": "in-pb"
+      }
+    ],
+    "date": {
+      "iso": "2027-12-28",
+      "datetime": {
+        "year": 2027,
+        "month": 12,
+        "day": 28
+      }
+    }
+  },
+  {
+    "name": "Losoong / Namsoong",
+    "description": "Losoong / Namsoong is a day off for government staff in Sikkim, India on Tuesday, 28 December 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/losoong-namsoong",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-12-28",
+      "datetime": {
+        "year": 2027,
+        "month": 12,
+        "day": 28
+      }
+    }
+  },
+  {
+    "name": "Losoong / Namsoong",
+    "description": "Losoong / Namsoong is a day off for government staff in Sikkim, India on Wednesday, 29 December 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/losoong-namsoong",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
+      }
+    ],
+    "date": {
+      "iso": "2027-12-29",
+      "datetime": {
+        "year": 2027,
+        "month": 12,
+        "day": 29
       }
     }
   },
@@ -7095,6 +8600,33 @@
         "name": "Mizoram",
         "exception": null,
         "iso": "in-mz"
+      }
+    ],
+    "date": {
+      "iso": "2027-12-31",
+      "datetime": {
+        "year": 2027,
+        "month": 12,
+        "day": 31
+      }
+    }
+  },
+  {
+    "name": "Losoong / Namsoong",
+    "description": "Losoong / Namsoong is a day off for government staff in Sikkim, India on Friday, 31 December 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/india/losoong-namsoong",
+    "locations": "SK",
+    "states": [
+      {
+        "id": 356030,
+        "abbrev": "SK",
+        "name": "Sikkim",
+        "exception": null,
+        "iso": "in-sk"
       }
     ],
     "date": {

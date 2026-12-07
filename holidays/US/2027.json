@@ -1676,9 +1676,9 @@
     "name": "Shrove Tuesday/Mardi Gras",
     "description": "Shrove Tuesday is traditionally known as the day prior to Lent but it also serves as a day of celebration, known as Mardi Gras.",
     "type": [
-      "Local holiday"
+      "Local observance"
     ],
-    "primary_type": "State Holiday",
+    "primary_type": "Local observance",
     "canonical_url": "https://calendarific.com/holiday/us/shrove-tuesday",
     "locations": "FL (community)",
     "states": [
@@ -12088,9 +12088,9 @@
     "name": "Rosh Hashana",
     "description": "Rosh Hashanah is the Jewish New Year. Many Jewish-run organizations in the US are closed during the two-day celebration.",
     "type": [
-      "Local holiday"
+      "Local observance"
     ],
-    "primary_type": "State Holiday",
+    "primary_type": "Local observance",
     "canonical_url": "https://calendarific.com/holiday/us/rosh-hashana-tx",
     "locations": "TX (optional)",
     "states": [
@@ -16536,6 +16536,60 @@
     }
   },
   {
+    "name": "Washington's Birthday (Georgia observance)",
+    "description": "Washington's Birthday (Georgia observance) is a day off for government staff in Georgia, United States on Thursday, 23 December 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/us/washington-s-birthday-georgia-observance",
+    "locations": "GA",
+    "states": [
+      {
+        "id": 13,
+        "abbrev": "GA",
+        "name": "Georgia",
+        "exception": null,
+        "iso": "us-ga"
+      }
+    ],
+    "date": {
+      "iso": "2027-12-23",
+      "datetime": {
+        "year": 2027,
+        "month": 12,
+        "day": 23
+      }
+    }
+  },
+  {
+    "name": "Washington's Birthday (observed)",
+    "description": "Washington's Birthday (observed) is a day off for government staff in Indiana, United States on Thursday, 23 December 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/us/washingtons-birthday-observed",
+    "locations": "IN",
+    "states": [
+      {
+        "id": 17,
+        "abbrev": "IN",
+        "name": "Indiana",
+        "exception": null,
+        "iso": "us-in"
+      }
+    ],
+    "date": {
+      "iso": "2027-12-23",
+      "datetime": {
+        "year": 2027,
+        "month": 12,
+        "day": 23
+      }
+    }
+  },
+  {
     "name": "Christmas Day (substitute)",
     "description": "Christmas Day celebrates Jesus Christ's birth.",
     "type": [
@@ -17644,6 +17698,60 @@
         "year": 2027,
         "month": 12,
         "day": 27
+      }
+    }
+  },
+  {
+    "name": "Day after Christmas (observed)",
+    "description": "Day after Christmas (observed) is a day off for government staff in South Carolina, United States on Tuesday, 28 December 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/us/day-after-christmas-observed",
+    "locations": "SC",
+    "states": [
+      {
+        "id": 45,
+        "abbrev": "SC",
+        "name": "South Carolina",
+        "exception": null,
+        "iso": "us-sc"
+      }
+    ],
+    "date": {
+      "iso": "2027-12-28",
+      "datetime": {
+        "year": 2027,
+        "month": 12,
+        "day": 28
+      }
+    }
+  },
+  {
+    "name": "New Year's Eve (observed)",
+    "description": "New Year's Eve (observed) is a day off for government staff in Michigan, United States on Thursday, 30 December 2027.",
+    "type": [
+      "Local observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/us/new-years-eve-observed",
+    "locations": "MI",
+    "states": [
+      {
+        "id": 26,
+        "abbrev": "MI",
+        "name": "Michigan",
+        "exception": null,
+        "iso": "us-mi"
+      }
+    ],
+    "date": {
+      "iso": "2027-12-30",
+      "datetime": {
+        "year": 2027,
+        "month": 12,
+        "day": 30
       }
     }
   },

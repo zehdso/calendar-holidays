@@ -1,115 +1,115 @@
 {
   "version": 3,
-  "updated": "2026-11-30T11:10:13Z",
+  "updated": "2026-12-07T11:03:42Z",
   "countries": {
     "IN": {
       "2026": {
         "holidayCount": 405,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2027": {
-        "holidayCount": 249,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "holidayCount": 306,
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2028": {
         "holidayCount": 156,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2029": {
         "holidayCount": 53,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2030": {
         "holidayCount": 54,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       }
     },
     "SA": {
       "2026": {
         "holidayCount": 17,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2027": {
         "holidayCount": 16,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2028": {
         "holidayCount": 17,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2029": {
         "holidayCount": 16,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2030": {
         "holidayCount": 17,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       }
     },
     "US": {
       "2026": {
         "holidayCount": 652,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2027": {
-        "holidayCount": 640,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "holidayCount": 644,
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2028": {
         "holidayCount": 636,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2029": {
         "holidayCount": 628,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2030": {
         "holidayCount": 626,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       }
     },
     "AE": {
       "2026": {
         "holidayCount": 23,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2027": {
         "holidayCount": 22,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2028": {
         "holidayCount": 22,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2029": {
         "holidayCount": 12,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2030": {
         "holidayCount": 12,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       }
     },
     "IR": {
       "2026": {
         "holidayCount": 40,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2027": {
         "holidayCount": 33,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2028": {
         "holidayCount": 32,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2029": {
         "holidayCount": 27,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       },
       "2030": {
         "holidayCount": 27,
-        "lastUpdated": "2026-11-30T11:10:13Z"
+        "lastUpdated": "2026-12-07T11:03:42Z"
       }
     }
   }
