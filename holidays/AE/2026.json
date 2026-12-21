@@ -389,6 +389,25 @@
     }
   },
   {
+    "name": "Eid Al Etihad (Additional Government Holiday)",
+    "description": "Eid Al Etihad (Additional Government Holiday) is a day off for government staff in United Arab Emirates on Friday, 4 December 2026.",
+    "type": [
+      "Observance"
+    ],
+    "primary_type": "Government Holiday",
+    "canonical_url": "https://calendarific.com/holiday/united-arab-emirates/eid-al-etihad-additional-government-holiday",
+    "locations": "All",
+    "states": "All",
+    "date": {
+      "iso": "2026-12-04",
+      "datetime": {
+        "year": 2026,
+        "month": 12,
+        "day": 4
+      }
+    }
+  },
+  {
     "name": "December Solstice",
     "description": "December Solstice in United Arab Emirates (Abu Dhabi)",
     "type": [
